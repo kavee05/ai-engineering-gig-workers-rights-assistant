@@ -14,3 +14,5 @@ week3_project/
 data/raw/
 data/processed/*.jsonl
 data/pipeline_v1/*/prepared_text.jsonl
+# Exported PDFs for e-learning submission (kept local)
+/*.pdf

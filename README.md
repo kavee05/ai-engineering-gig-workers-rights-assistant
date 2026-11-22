@@ -99,7 +99,8 @@ ai-engineering-gig-workers-rights-assistant/
 │   ├── week2_architecture_decisions.md  ADRs and traceability matrix
 │   ├── week3_data_inventory.md      data sources, rights and inspection evidence
 │   ├── week3_pipeline_diagram.png   executed V1 data pipeline (and .drawio)
-│   └── week3_pipeline_decisions.md  chunking comparison, stage contracts, failure points
+│   ├── week3_pipeline_decisions.md  chunking comparison, stage contracts, failure points
+│   └── week4_data_quality_report.md data quality and bias audit, quality-gate decision
 ├── data/
 │   ├── sources.md                   official document list
 │   ├── week3_manifest.json          Part B lineage manifest
@@ -108,7 +109,7 @@ ai-engineering-gig-workers-rights-assistant/
 │   └── pipeline_v1/documents/       Part C pipeline manifest and evidence
 ├── src/           application code
 ├── notebooks/     week3_pipeline.ipynb (runs in Colab)
-├── evaluation/    test sets and results
+├── evaluation/    week4_audit_checks.py (data quality checks), later test sets
 └── prompts/       prompt templates
 ```
 
@@ -119,7 +120,7 @@ ai-engineering-gig-workers-rights-assistant/
 | 1 | AI Engineering landscape and project scoping | Done. Wrote the project scope, set up this repository, and added the group observation sheet and system map. | [`docs/`](docs/) |
 | 2 | Planning: requirements, evaluation criteria and V1 architecture | Done. Refined the project framing and scope, wrote 7 functional, 5 non-functional and 5 Responsible AI requirements, defined evaluation criteria with thresholds, and designed the V1 architecture with 4 architecture decisions and a traceability matrix. | [`week2_requirements.md`](docs/week2_requirements.md), [`week2_evaluation_criteria.md`](docs/week2_evaluation_criteria.md), [`week2_architecture_v1.png`](docs/week2_architecture_v1.png), [`week2_architecture_decisions.md`](docs/week2_architecture_decisions.md) |
 | 3 | Data engineering: ingestion, preparation, validation and lineage | Done. Built an executable PDF pipeline that downloads Act 872 and P.U.(A) 143/2026 from the official KESUMA portal, removes headers and front matter, and splits the text by section. Compared fixed, paragraph aware and section aware chunking: section aware gave 0 mixed chunks (vs 84) and a citation on every record. All 112 sections detected and checked against the Act's contents pages, lineage manifests with SHA-256, and a repeatability check that passed. | [`week3_pipeline.ipynb`](notebooks/week3_pipeline.ipynb), [`week3_data_inventory.md`](docs/week3_data_inventory.md), [`week3_pipeline_diagram.png`](docs/week3_pipeline_diagram.png), [`week3_pipeline_decisions.md`](docs/week3_pipeline_decisions.md), [`week3_manifest.json`](data/week3_manifest.json), [`data/processed/`](data/processed/), [`data/pipeline_v1/documents/`](data/pipeline_v1/documents/) |
-| 4 | To be added | Planned | |
+| 4 | Data quality and responsible data practices | Done. Audited the Week 3 Part C output (138 records) on completeness, consistency, accuracy, timeliness and uniqueness. Both validation rules passed on all 138 records; found one heading defect (S01-37-01) and coverage gaps for BM text and the earnings slip and deduction determinations. **Quality gate: GO WITH CONDITIONS.** Outstanding actions: (1) fix the heading matcher, record pages per piece and add rule V3; (2) ingest Akta 872 (BM), the two Director General determinations and P.U.(A) 146/2026, then re-audit. | [`week4_data_quality_report.md`](docs/week4_data_quality_report.md), [`week4_audit_checks.py`](evaluation/week4_audit_checks.py) |
 | 5 | To be added | Planned | |
 | 6 | To be added | Planned | |
 | 7 | To be added | Planned | |
