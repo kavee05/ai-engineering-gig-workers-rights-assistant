@@ -62,9 +62,9 @@ From what I could find, there is no tool that lets a Malaysian gig worker ask ab
 
 ## Objectives
 
-1. **O1:** Build a RAG pipeline over Act 872, its regulations and official KESUMA guidance for the four pilot areas, where every answer cites its section.
-2. **O2:** Build and test guardrails that refuse personal legal advice and case predictions, admit when the sources are not enough, and point workers to eAduan Gig, conciliation or the Tribunal.
-3. **O3:** Evaluate the system on a test set of at least 85 BM and English questions for answer correctness, citation correctness, refusal behaviour, response time and the gap between languages.
+1. **O1:** To design a RAG pipeline over Act 872, its regulations and official KESUMA guidance.
+2. **O2:** To build guardrails that refuse personal legal advice and point workers to the right official channel.
+3. **O3:** To evaluate the system on BM and English questions for correctness, citation accuracy, refusal behaviour and response time.
 
 The objectives were refined in Week 2. Details are in [`docs/week2_requirements.md`](docs/week2_requirements.md).
 
