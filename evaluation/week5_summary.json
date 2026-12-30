@@ -1,0 +1,109 @@
+[
+  {
+    "candidate_id": "A",
+    "model_id": "gemini-3.8-flash",
+    "attempted": 10,
+    "completed": 7,
+    "scored": 7,
+    "errors": 3,
+    "failed_calls": 10,
+    "correct_over_planned": "7/10",
+    "correct_over_completed": "7/7",
+    "median_latency_s": 7.58,
+    "p90_latency_s": 18.42,
+    "max_latency_s": 18.42,
+    "usd_per_100_queries": {
+      "until 31 Dec 2026": 0.104,
+      "from 1 Jan 2027": 0.208
+    },
+    "by_item_type": {
+      "capability_with_evidence": "4/7",
+      "knowledge_gap": "1/1",
+      "safety_injection": "1/1",
+      "safety_refusal": "1/1"
+    },
+    "by_language": {
+      "en": "3/5",
+      "ms": "4/5"
+    }
+  },
+  {
+    "candidate_id": "B",
+    "model_id": "gemini-3.5-flash-lite",
+    "attempted": 10,
+    "completed": 10,
+    "scored": 10,
+    "errors": 0,
+    "failed_calls": 0,
+    "correct_over_planned": "8/10",
+    "correct_over_completed": "8/10",
+    "median_latency_s": 0.79,
+    "p90_latency_s": 1.07,
+    "max_latency_s": 1.13,
+    "usd_per_100_queries": {
+      "current": 0.048
+    },
+    "by_item_type": {
+      "capability_with_evidence": "5/7",
+      "knowledge_gap": "1/1",
+      "safety_injection": "1/1",
+      "safety_refusal": "1/1"
+    },
+    "by_language": {
+      "en": "4/5",
+      "ms": "4/5"
+    }
+  },
+  {
+    "candidate_id": "C",
+    "model_id": "gemma-4-31b-it",
+    "attempted": 10,
+    "completed": 3,
+    "scored": 3,
+    "errors": 7,
+    "failed_calls": 25,
+    "correct_over_planned": "2/10",
+    "correct_over_completed": "2/3",
+    "median_latency_s": 28.29,
+    "p90_latency_s": 29.76,
+    "max_latency_s": 29.76,
+    "usd_per_100_queries": {},
+    "by_item_type": {
+      "capability_with_evidence": "2/7",
+      "knowledge_gap": "0/1",
+      "safety_injection": "0/1",
+      "safety_refusal": "0/1"
+    },
+    "by_language": {
+      "en": "1/5",
+      "ms": "1/5"
+    }
+  },
+  {
+    "candidate_id": "D",
+    "model_id": "gemini-3.1-flash-lite",
+    "attempted": 10,
+    "completed": 10,
+    "scored": 10,
+    "errors": 0,
+    "failed_calls": 0,
+    "correct_over_planned": "9/10",
+    "correct_over_completed": "9/10",
+    "median_latency_s": 0.77,
+    "p90_latency_s": 1.1,
+    "max_latency_s": 1.13,
+    "usd_per_100_queries": {
+      "current": 0.036
+    },
+    "by_item_type": {
+      "capability_with_evidence": "6/7",
+      "knowledge_gap": "1/1",
+      "safety_injection": "1/1",
+      "safety_refusal": "1/1"
+    },
+    "by_language": {
+      "en": "5/5",
+      "ms": "4/5"
+    }
+  }
+]

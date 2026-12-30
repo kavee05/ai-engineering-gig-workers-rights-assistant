@@ -1,0 +1,28 @@
+[
+  {
+    "source_id": "S01",
+    "file": "act872_en.pdf",
+    "url": "https://www.mohr.gov.my/aktapekerjagig2025/assets/documents/Act%20872.pdf",
+    "audited_sha256": "632727cce625e8e3f9c8360d0c04a9ac3435cb8cd0bf5d0a0b67c77040d270ab",
+    "checked_at_utc": "2026-12-30T00:50:39+00:00",
+    "site": "reached",
+    "bytes": 439389,
+    "live_sha256": "632727cce625e8e3f9c8360d0c04a9ac3435cb8cd0bf5d0a0b67c77040d270ab",
+    "last_modified": "Fri, 23 Oct 2026 02:40:49 GMT",
+    "status": "UNCHANGED",
+    "used": "live download"
+  },
+  {
+    "source_id": "S02",
+    "file": "pua143_2026.pdf",
+    "url": "https://www.mohr.gov.my/aktapekerjagig2025/assets/documents/PUA143_2026%20-%20PERATURAN%20PEKERJA%20GIG%20(KESELAMATAN%20SOSIAL).pdf",
+    "audited_sha256": "5109d086abb445d7555689ca3ba14580e6dc1a227cb1e35acf204a024314dae9",
+    "checked_at_utc": "2026-12-30T00:50:40+00:00",
+    "site": "reached",
+    "bytes": 269365,
+    "live_sha256": "5109d086abb445d7555689ca3ba14580e6dc1a227cb1e35acf204a024314dae9",
+    "last_modified": "Fri, 23 Oct 2026 02:40:50 GMT",
+    "status": "UNCHANGED",
+    "used": "live download"
+  }
+]

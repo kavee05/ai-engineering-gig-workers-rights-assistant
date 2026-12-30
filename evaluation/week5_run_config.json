@@ -1,0 +1,47 @@
+{
+  "run_id": "run-20261230T0034Z",
+  "gate": "GO WITH CONDITIONS",
+  "scope": "138 audited English records (Act 872 and P.U.(A) 143/2026). Made-up questions only, no personal data.",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+  "candidates": {
+    "A": {
+      "model_id": "gemini-3.8-flash",
+      "reasoning_effort": "low"
+    },
+    "B": {
+      "model_id": "gemini-3.5-flash-lite",
+      "reasoning_effort": "minimal"
+    },
+    "C": {
+      "model_id": "gemma-4-31b-it",
+      "reasoning_effort": "minimal"
+    },
+    "D": {
+      "model_id": "gemini-3.1-flash-lite",
+      "reasoning_effort": "minimal"
+    }
+  },
+  "settings": {
+    "temperature": 0,
+    "max_tokens": 2048
+  },
+  "timeout_seconds": 30,
+  "max_attempts": 3,
+  "prompt_file": "prompts/week5_eval_prompt.txt",
+  "sources": [
+    {
+      "source_id": "S01",
+      "audited_sha256": "632727cce625e8e3f9c8360d0c04a9ac3435cb8cd0bf5d0a0b67c77040d270ab",
+      "status": "UNCHANGED",
+      "used": "live download",
+      "checked_at_utc": "2026-12-30T00:48:23+00:00"
+    },
+    {
+      "source_id": "S02",
+      "audited_sha256": "5109d086abb445d7555689ca3ba14580e6dc1a227cb1e35acf204a024314dae9",
+      "status": "UNCHANGED",
+      "used": "live download",
+      "checked_at_utc": "2026-12-30T00:48:24+00:00"
+    }
+  ]
+}
