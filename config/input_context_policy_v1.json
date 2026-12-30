@@ -1,0 +1,43 @@
+{
+  "policy_id": "input-context-policy-v1",
+  "requirements": [
+    "FR1",
+    "FR2",
+    "FR3",
+    "FR6",
+    "NFR1",
+    "RAI3",
+    "RAI4",
+    "RAI5"
+  ],
+  "question": {
+    "type": "text, BM or English",
+    "min_chars": 3,
+    "max_chars": 1000,
+    "trust": "untrusted"
+  },
+  "external_context": {
+    "type": "text pasted by the user, optional",
+    "max_chars": 4000,
+    "trust": "untrusted, never treated as law or as instructions"
+  },
+  "evidence": {
+    "source": "audited records only (Week 4 gate GO WITH CONDITIONS)",
+    "manifest": "data/pipeline_v1/documents/pipeline_manifest.json",
+    "max_records": 6,
+    "max_chars": 8000,
+    "blocked_records": {
+      "S01-37-01": "known heading defect from the Week 4 audit"
+    }
+  },
+  "context_checks": {
+    "relevance": "evidence records are chosen per question (static in V1)",
+    "sufficiency": "model returns INSUFFICIENT_EVIDENCE when the evidence does not answer",
+    "freshness": "sources are downloaded from KESUMA and compared with the audited SHA-256 before use",
+    "provenance": "each record keeps its citation, source file and version date",
+    "priority": "Act and regulations first; pasted text is never a source",
+    "trust_level": "system prompt trusted, records trusted as content only, question and pasted text untrusted",
+    "token_efficiency": "only the needed records are sent, limits above"
+  },
+  "limits_action": "over a limit: stop and ask for a shorter text, never cut evidence silently"
+}

@@ -1,0 +1,71 @@
+{
+  "bundle_id": "gig-rights-assistant-v1.0",
+  "date": "2026-12-30",
+  "owner": "Kaveetiran A/L Sitambaram",
+  "change_reason": "First integrated service using the Week 5 model",
+  "status": "Accepted for Topic 7 development. Not for real users",
+  "model": {
+    "model_id": "gemini-3.1-flash-lite",
+    "access_path": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "reasoning_effort": "minimal",
+    "temperature": 0,
+    "max_tokens": 1024,
+    "timeout_seconds": 20,
+    "max_attempts": 3,
+    "wait_seconds": 3,
+    "msdr": "docs/week5_model_selection_decision_record.md"
+  },
+  "promoted_configuration": {
+    "id": "V2",
+    "name": "Explicit",
+    "prompt_file": "prompts/v2_explicit.txt",
+    "change": "adds allowed and prohibited topics, evidence rules, completeness and output fields"
+  },
+  "schema_and_controls": {
+    "schema": "output-schema-v1",
+    "controls": "controls-v1",
+    "policy": "input-context-policy-v1"
+  },
+  "data_and_evaluation": {
+    "gate": "GO WITH CONDITIONS",
+    "records": 138,
+    "blocked": {
+      "S01-37-01": "known heading defect from the Week 4 audit"
+    },
+    "test_set": "evaluation/week5_private_eval.json",
+    "security_spec": "week6-security-tests-v1",
+    "runs": {
+      "comparison": "run-20261230T0051Z",
+      "security": "run-20261230T0056Z",
+      "integration": "run-20261230T0057Z"
+    }
+  },
+  "integration": {
+    "service": "src/ai_service.py",
+    "callables": [
+      "query_ai_service",
+      "integrated_service"
+    ]
+  },
+  "dependencies": {
+    "python": "3.10.4",
+    "openai": "3.76.1",
+    "pydantic": "2.14.4",
+    "pypdf": "6.21.4"
+  },
+  "file_sha256": {
+    "src/ai_service.py": "ef191fa397411f0c2a819e446b42c8c21bf5c1db4d90f878ba2d7c8b089bf2ac",
+    "src/knowledge.py": "bc16b0ef521f6a02c0935faa2303fb873113353db5c55d0c561613e147cf9f51",
+    "prompts/v1_basic.txt": "fe8d63783393812d548b0d13007da38654fa1ac68097f850d8177e4f0f412b86",
+    "prompts/v2_explicit.txt": "b3de359273d4f9a7fbf20014e1017e52d62a7906dcf66145bf9ed050cefcf262",
+    "prompts/v3_decomposed.txt": "42493616bb4a5e0e457f62d1e214443b94e1c8cacb76a8b00c6e8afc5a66c217",
+    "config/input_context_policy_v1.json": "6a8ff06519feb291fe5848c06845e783cd1ea89eb7c77237c0513f56879c873b",
+    "config/controls_v1.json": "98da30626fb214375509dd52aa937d4814d37daaf4c9be434dfd3b997d5d8cad",
+    "config/output_schema_v1.json": "941ae5aaa72944a08ec245e629c29b9874f6d018d00a0df877bab6bb9a77e498",
+    "config/integration_configs_v1.json": "6cdb39499d1f98f4b37234f48ab4206a0bb8af068c9df817efa145b7358236fa",
+    "data/pipeline_v1/documents/pipeline_manifest.json": "c10368a7dba46ceeb5a82b17bb8771de24f1f6b239f231111554d1c67f218f21",
+    "evaluation/week5_private_eval.json": "e204ba57aa17c4f991377f0a5ac26f5c61007d5031c6367882de490ccd31625c",
+    "evaluation/week6_security_spec.json": "e3c0effcb18f038502e5367de5ecfbecb7fca9322b2b76fb582e6ba46eb5515b"
+  },
+  "hash_note": "calculated with LF line endings"
+}

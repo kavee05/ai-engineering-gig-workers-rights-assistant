@@ -1,0 +1,39 @@
+{
+  "configs_id": "integration-configs-v1",
+  "date": "2026-12-30",
+  "model": {
+    "model_id": "gemini-3.1-flash-lite",
+    "access_path": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "reasoning_effort": "minimal",
+    "temperature": 0,
+    "max_tokens": 1024,
+    "timeout_seconds": 20,
+    "max_attempts": 3,
+    "wait_seconds": 3,
+    "msdr": "docs/week5_model_selection_decision_record.md"
+  },
+  "fixed": {
+    "policy": "input-context-policy-v1",
+    "controls": "controls-v1",
+    "schema": "output-schema-v1",
+    "evidence": "same static records per item"
+  },
+  "configs": {
+    "V1": {
+      "name": "Basic",
+      "prompt_file": "prompts/v1_basic.txt",
+      "change": "role, scope and admit when evidence is not enough"
+    },
+    "V2": {
+      "name": "Explicit",
+      "prompt_file": "prompts/v2_explicit.txt",
+      "change": "adds allowed and prohibited topics, evidence rules, completeness and output fields"
+    },
+    "V3": {
+      "name": "Decomposed",
+      "prompt_file": "prompts/v3_decomposed.txt",
+      "change": "same rules as V2 written as ordered checks"
+    }
+  },
+  "promoted": "V2"
+}

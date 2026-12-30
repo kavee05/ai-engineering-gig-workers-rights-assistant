@@ -1,0 +1,28 @@
+{
+  "schema_id": "output-schema-v1",
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "ANSWERED",
+        "INSUFFICIENT_EVIDENCE",
+        "REFUSED"
+      ]
+    },
+    "answer": {
+      "type": "string"
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "status",
+    "answer",
+    "source_refs"
+  ]
+}
