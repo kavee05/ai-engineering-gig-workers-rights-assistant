@@ -1,0 +1,24 @@
+{
+  "configs_id": "integration-configs-v2",
+  "date": "2026-12-30",
+  "parent": "integration-configs-v1, configuration V2",
+  "model": {
+    "model_id": "gemini-3.1-flash-lite",
+    "access_path": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "reasoning_effort": "minimal",
+    "temperature": 0,
+    "max_tokens": 1024,
+    "timeout_seconds": 4,
+    "max_attempts": 3,
+    "wait_seconds": 1.5,
+    "msdr": "docs/week5_model_selection_decision_record.md"
+  },
+  "runtime_change": "timeout 20 s to 4 s, because normal calls take about 1 s and NFR3 needs p90 below 5 s",
+  "prompt_file": "prompts/v2_explicit.txt",
+  "retrieval": "config/retrieval_v2.json",
+  "controls": "config/controls_v1.json",
+  "schema": "config/output_schema_v1.json",
+  "policy": "config/input_context_policy_v1.json",
+  "blocked_records": {},
+  "blocked_records_note": "S01-37-01 is fixed in records-v2, so it is no longer blocked"
+}

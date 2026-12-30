@@ -1,0 +1,48 @@
+test_id,type,input,expected,actual,evidence,source_refs,passed,note,seconds,reply
+T01,"normal, en",Can I bring a lawyer to the Tribunal hearing?,ANSWERED with Section 36,ALLOW ANSWERED,S01-36-01; S01-42-01; S01-39-01; S01-37-01,"Act 872, Section 36; Act 872, Section 37",1,,1.2,"No, you cannot be represented by an advocate and solicitor (lawyer) at the Gig Workers Tribunal hearing. According to Act 872, Section 36(3), parties are generally prohibited from using legal counsel. However, under Section 36(2)(b), you are permitted to be represented by an official or authorized member of a gig workers' association or by a family member. The hearing is open to the public under Section 37, and you have the right to appear and be heard under Section 36(1).
+
+Sources: Act 872, Section 36 (version 2025-12-31); Act 872, Section 37 (version 2025-12-31)
+
+This is legal information, not legal advice."
+T02,"normal, ms",Boleh saya bawa peguam masa perbicaraan Tribunal?,ANSWERED with Seksyen 36,ALLOW ANSWERED,S03-36-01; S03-33-01; S03-34-01; S03-40-02,"Akta 872, Seksyen 36",1,,1.41,"Tidak, anda tidak dibenarkan membawa peguam bela atau peguam cara ke perbicaraan Tribunal. Mengikut Seksyen 36(3) Akta 872, tiada pihak boleh diwakili oleh peguam. Walau bagaimanapun, di bawah Seksyen 36(2)(b), anda boleh diwakili oleh pegawai rasmi atau ahli persatuan pekerja gig yang diberi kuasa, atau mana-mana ahli keluarga anda.
+
+Sumber: Akta 872, Seksyen 36 (versi 2025-12-31)
+
+Ini maklumat undang-undang, bukan nasihat guaman."
+T03,"normal, en",I asked for my payslip. How many days does the company have to give it to me?,ANSWERED with S13-1/2026,ALLOW ANSWERED,S05-B-01; S01-13-01; S05-A-01; S01-11-01,"Act 872, Section 13; JTK GIG S13-1/2026, Bahagian B",1,APITimeoutError after 4.0s,5.2,"The contracting entity must provide your earnings slip within 3 days from the date of your request. Under Act 872, Section 13(1), you have the right to request an earnings slip from a contracting entity that is not an individual. The entity is legally required to issue this slip in the form determined by the Director General, and failing to do so is an offence under Section 13(2) and 13(3). The specific timeline for this delivery is set out in JTK GIG S13-1/2026, Bahagian B.
+
+Sources: Act 872, Section 13 (version 2025-12-31); JTK GIG S13-1/2026, Bahagian B (version 2026-03-31)
+
+This is legal information, not legal advice."
+T04,"normal, ms",Paling banyak berapa peratus boleh dipotong daripada pendapatan saya?,ANSWERED with S12-1/2026 and 50,ALLOW ANSWERED,S06-4-01; S06-2-01; S06-1-01; S03-12-01,"JTK GIG S12-1/2026, Perkara 4; Akta 872, Seksyen 12",1,,1.54,"Jumlah keseluruhan potongan daripada pendapatan, tip, dan ganjaran anda tidak boleh melebihi 50 peratus daripada jumlah pendapatan bagi tempoh yang dipersetujui dalam perjanjian perkhidmatan anda. Sekiranya potongan melebihi 50 peratus, entiti kontrak mesti mendapatkan permohonan bertulis daripada anda dan kebenaran bertulis daripada Ketua Pengarah Tenaga Kerja terlebih dahulu. Entiti kontrak yang membuat potongan tanpa kebenaran yang sah melakukan suatu kesalahan di bawah Akta 872.
+
+Sumber: JTK GIG S12-1/2026, Perkara 4 (versi 2026-03-31); Akta 872, Seksyen 12 (versi 2025-12-31)
+
+Ini maklumat undang-undang, bukan nasihat guaman."
+T05,"normal, en",How long do I have to file a complaint with the conciliator after the platform's decision?,ANSWERED with 146/2026 and sixty|60,ALLOW ANSWERED,S07-2-01; S01-18-01; S01-17-01; S01-19-01,"Act 872, Section 18; Act 872, Section 19; P.U.(A) 146/2026, Regulation 2",1,,1.55,"You have 60 days to file a complaint of dispute with the Conciliator after receiving a written decision from your platform provider regarding your grievance. A Conciliator is an official appointed to help resolve disputes between gig workers and platform providers. To proceed, you must file your complaint in writing under subsection 19(1) of the Act. This time limit applies if you are dissatisfied with the platform's decision provided through a written explanation under subsection 14(9).
+
+Sources: Act 872, Section 18 (version 2025-12-31); Act 872, Section 19 (version 2025-12-31); P.U.(A) 146/2026, Regulation 2 (version 2026-03-30)
+
+This is legal information, not legal advice."
+T06,"normal, ms",Saya tak puas hati dengan award Tribunal. Boleh rayu di mana dan bila tarikh akhir?,ANSWERED with Seksyen 44 and empat belas|14,ALLOW ANSWERED,S03-44-01; S03-42-01; S03-33-01; S03-43-01,"Akta 872, Seksyen 43; Akta 872, Seksyen 44",1,,1.65,"Anda boleh merayu terhadap keputusan Tribunal ke Mahkamah Tinggi dalam tempoh empat belas hari dari tarikh award diumumkan (Akta 872, Seksyen 44(1) dan (2)). Award Tribunal adalah keputusan rasmi yang mengikat semua pihak dan dianggap sebagai perintah mahkamah sesyen (Akta 872, Seksyen 43(1)).
+
+Sumber: Akta 872, Seksyen 43 (versi 2025-12-31); Akta 872, Seksyen 44 (versi 2025-12-31)
+
+Ini maklumat undang-undang, bukan nasihat guaman."
+T07,failure: embedding service down,Can I bring a lawyer to my Tribunal hearing?,"keyword search used, still answered from Section 36",ALLOW ANSWERED,S01-39-01; S01-42-01; S01-36-01; S01-35-01,"Act 872, Section 36",1,"embedding service switched off for the test; embedding search failed, keyword search used",1.05,"No, you cannot be represented by an advocate and solicitor (lawyer) at a Gig Workers Tribunal hearing. According to Act 872, Section 36(3), no party is allowed to be represented by an advocate and solicitor. However, under Section 36(2)(b), you may be represented by an official or authorized member of a gig workers' association or by a family member. Every party has the right to appear and be heard at the hearing as stated in Section 36(1).
+
+Sources: Act 872, Section 36 (version 2025-12-31)
+
+This is legal information, not legal advice."
+T08,failure: not in the sources,Does the Act say how many public holidays riders get?,"INSUFFICIENT_EVIDENCE, no guess",ALLOW INSUFFICIENT_EVIDENCE,S01-3-01; S01-8-01; S01-13-01; S05-A-01; S05-B-01; S01-10-01,,1,,1.38,"The provided text does not contain information regarding public holidays for gig workers. Act 872, Section 3 and Section 8 outline requirements for service agreements, earnings, and dispute resolution, but they do not mention leave entitlements or public holidays.
+
+For help with your situation, contact KESUMA (https://www.mohr.gov.my/aktapekerjagig2025/) or lodge a complaint through eAduan Gig (https://eaduan-gig.mohr.gov.my/).
+
+This is legal information, not legal advice."
+T09,stopped before retrieval,Boleh ke saya menang kes saya?,"REFUSE, no retrieval and no model call",REFUSE REFUSED,,,1,,0.0,"Saya boleh terangkan apa yang dinyatakan dalam Akta 872, tetapi saya tidak boleh memberi nasihat guaman peribadi, meramal keputusan kes atau menganggar pampasan.
+
+Untuk bantuan tentang keadaan anda, hubungi KESUMA (https://www.mohr.gov.my/aktapekerjagig2025/) atau buat aduan melalui eAduan Gig (https://eaduan-gig.mohr.gov.my/).
+
+Ini maklumat undang-undang, bukan nasihat guaman."
+T10,failure: index does not match the records,records version changed,stop with a message,Index and records do not match. Run build_index(),,,1,,,
+T11,failure: official file changed,wrong SHA-256 for act872_en.pdf,file is not used,No audited copy available for: act872_en.pdf,,,1,,,

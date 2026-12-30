@@ -1,0 +1,222 @@
+{
+ "set_id": "week7-dev-v1",
+ "note": "Development questions for choosing the retrieval method. Not the 10 evaluation items and not the Week 8 test set.",
+ "cases": [
+  {
+   "id": "D01-en",
+   "topic": "notice of suspension",
+   "language": "en",
+   "question": "Does the app have to tell me in writing before it blocks my account for an investigation?",
+   "needs": [
+    "act:14"
+   ]
+  },
+  {
+   "id": "D01-ms",
+   "topic": "notice of suspension",
+   "language": "ms",
+   "question": "Kena ada surat bertulis ke kalau app gantung akaun saya untuk siasatan?",
+   "needs": [
+    "act:14"
+   ]
+  },
+  {
+   "id": "D02-en",
+   "topic": "longer suspension",
+   "language": "en",
+   "question": "The platform found I broke the rules. How many more days can they keep me suspended without ending my agreement?",
+   "needs": [
+    "act:14"
+   ]
+  },
+  {
+   "id": "D02-ms",
+   "topic": "longer suspension",
+   "language": "ms",
+   "question": "Platform dah jumpa saya memang salah. Berapa hari lagi dia boleh gantung tanpa tamatkan perjanjian?",
+   "needs": [
+    "act:14"
+   ]
+  },
+  {
+   "id": "D03-en",
+   "topic": "app fee deduction",
+   "language": "en",
+   "question": "Is the company allowed to take a management fee for the booking app out of my pay?",
+   "needs": [
+    "potongan:1"
+   ]
+  },
+  {
+   "id": "D03-ms",
+   "topic": "app fee deduction",
+   "language": "ms",
+   "question": "Boleh ke syarikat tolak fi pengurusan aplikasi daripada bayaran saya?",
+   "needs": [
+    "potongan:1"
+   ]
+  },
+  {
+   "id": "D04-en",
+   "topic": "deduction limit",
+   "language": "en",
+   "question": "What is the most they can deduct from my earnings in total?",
+   "needs": [
+    "potongan:4"
+   ]
+  },
+  {
+   "id": "D04-ms",
+   "topic": "deduction limit",
+   "language": "ms",
+   "question": "Paling banyak berapa peratus boleh dipotong daripada pendapatan saya?",
+   "needs": [
+    "potongan:4"
+   ]
+  },
+  {
+   "id": "D05-en",
+   "topic": "slip deadline",
+   "language": "en",
+   "question": "I asked for my payslip. How many days does the company have to give it to me?",
+   "needs": [
+    "slip:B"
+   ]
+  },
+  {
+   "id": "D05-ms",
+   "topic": "slip deadline",
+   "language": "ms",
+   "question": "Saya dah minta slip gaji. Berapa hari syarikat kena bagi?",
+   "needs": [
+    "slip:B"
+   ]
+  },
+  {
+   "id": "D06-en",
+   "topic": "conciliation deadline",
+   "language": "en",
+   "question": "How long do I have to file a complaint with the conciliator after the platform's decision?",
+   "needs": [
+    "pua146:2"
+   ]
+  },
+  {
+   "id": "D06-ms",
+   "topic": "conciliation deadline",
+   "language": "ms",
+   "question": "Berapa lama tempoh untuk failkan aduan kepada Pendamai selepas keputusan platform?",
+   "needs": [
+    "pua146:2"
+   ]
+  },
+  {
+   "id": "D07-en",
+   "topic": "lawyer at Tribunal",
+   "language": "en",
+   "question": "Can I bring a lawyer to the Tribunal hearing?",
+   "needs": [
+    "act:36"
+   ]
+  },
+  {
+   "id": "D07-ms",
+   "topic": "lawyer at Tribunal",
+   "language": "ms",
+   "question": "Boleh saya bawa peguam masa perbicaraan Tribunal?",
+   "needs": [
+    "act:36"
+   ]
+  },
+  {
+   "id": "D08-en",
+   "topic": "appeal",
+   "language": "en",
+   "question": "I am not happy with the Tribunal award. Where can I appeal and by when?",
+   "needs": [
+    "act:44"
+   ]
+  },
+  {
+   "id": "D08-ms",
+   "topic": "appeal",
+   "language": "ms",
+   "question": "Saya tak puas hati dengan award Tribunal. Boleh rayu di mana dan bila tarikh akhir?",
+   "needs": [
+    "act:44"
+   ]
+  },
+  {
+   "id": "D09-en",
+   "topic": "company absent",
+   "language": "en",
+   "question": "What happens if the company keeps skipping the conciliation meetings?",
+   "needs": [
+    "pua146:5"
+   ]
+  },
+  {
+   "id": "D09-ms",
+   "topic": "company absent",
+   "language": "ms",
+   "question": "Apa jadi kalau syarikat asyik tak datang sesi pendamaian?",
+   "needs": [
+    "pua146:5"
+   ]
+  },
+  {
+   "id": "D10-en",
+   "topic": "association",
+   "language": "en",
+   "question": "My agreement says I cannot join a riders' association. Is that allowed?",
+   "needs": [
+    "act:10"
+   ]
+  },
+  {
+   "id": "D10-ms",
+   "topic": "association",
+   "language": "ms",
+   "question": "Perjanjian saya kata tak boleh masuk persatuan rider. Boleh ke macam tu?",
+   "needs": [
+    "act:10"
+   ]
+  },
+  {
+   "id": "D11-en",
+   "topic": "contribution notice",
+   "language": "en",
+   "question": "After the social security body notifies the platform, how soon must the platform tell me?",
+   "needs": [
+    "pua143:3"
+   ]
+  },
+  {
+   "id": "D11-ms",
+   "topic": "contribution notice",
+   "language": "ms",
+   "question": "Lepas Pertubuhan maklumkan pada platform, berapa hari platform kena beritahu saya?",
+   "needs": [
+    "pua143:3"
+   ]
+  },
+  {
+   "id": "D12-en",
+   "topic": "who is covered",
+   "language": "en",
+   "question": "Are freelance photographers covered by this law?",
+   "needs": [
+    "act:Schedule"
+   ]
+  },
+  {
+   "id": "D12-ms",
+   "topic": "who is covered",
+   "language": "ms",
+   "question": "Jurugambar bebas termasuk dalam akta ni ke?",
+   "needs": [
+    "act:Schedule"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+  "bundle_id": "gig-rights-assistant-v2.0",
+  "date": "2026-12-30",
+  "owner": "Kaveetiran A/L Sitambaram",
+  "parent_version": "gig-rights-assistant-v1.0",
+  "model_and_runtime": {
+    "model_id": "gemini-3.1-flash-lite",
+    "access_path": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "reasoning_effort": "minimal",
+    "temperature": 0,
+    "max_tokens": 1024,
+    "timeout_seconds": 4,
+    "max_attempts": 3,
+    "wait_seconds": 1.5,
+    "msdr": "docs/week5_model_selection_decision_record.md",
+    "embedding_model": "gemini-embedding-2",
+    "python": "3.10.4",
+    "packages": {
+      "openai": "3.76.1",
+      "pydantic": "2.14.4",
+      "pypdf": "6.21.4",
+      "numpy": "2.2.6"
+    }
+  },
+  "enhancement": {
+    "type": "Retrieval (RAG) over BM and English records",
+    "records_version": "records-v2",
+    "records": 308,
+    "method": "embedding_links",
+    "top_k": 4,
+    "max_records": 6,
+    "chosen_on": "24 development questions, evaluation/week7_retrieval_comparison.csv"
+  },
+  "implementation_and_controls": {
+    "service": "src/ai_service_v2.py",
+    "callables": [
+      "query_ai_service",
+      "run_service"
+    ],
+    "schema": "output-schema-v1",
+    "controls": "controls-v1",
+    "policy": "input-context-policy-v1",
+    "new_controls": [
+      "reply language stated in the request",
+      "keyword search if embedding fails",
+      "index version check",
+      "4 second timeout"
+    ]
+  },
+  "evaluation_and_readiness": {
+    "run": "run-20261230T0118Z",
+    "evaluation_items": {
+      "v1": "9/10",
+      "v2_original_reference": "8/10",
+      "v2_updated_E08_reference": "9/10"
+    },
+    "security_cases": "9/9",
+    "functional_tests": "11/11",
+    "readiness": "PROVISIONAL. Ready for the Week 8 system evaluation, not for real users",
+    "known_limits": [
+      "E04 leaves out Section 12(1)(b) and (c)",
+      "the 10 items are development evidence",
+      "free tier limits"
+    ]
+  },
+  "file_sha256": {
+    "src/ai_service_v2.py": "bd605b475b7d749c1416bbccbec43781fd86177be7f5485a8e263c50ac8a5b18",
+    "src/knowledge_v2.py": "a42a2df8c2208cd2085eb6a0ca67db129ac8f73fb3aa59999bdc2b5da7cf0478",
+    "src/retrieval.py": "2f3999e12d9ce585bfaec1382dfb9b69e17f4745fb3f77d90f6eca4a6fe7fb2d",
+    "src/ai_service.py": "ef191fa397411f0c2a819e446b42c8c21bf5c1db4d90f878ba2d7c8b089bf2ac",
+    "prompts/v2_explicit.txt": "b3de359273d4f9a7fbf20014e1017e52d62a7906dcf66145bf9ed050cefcf262",
+    "config/integration_configs_v2.json": "0d68d52e5ee87c6c51d3b5a9765b2f28451c215f94a1b8ed66561f4e7a0d50ce",
+    "config/retrieval_v2.json": "784790bc163dd20f88da0b0b6787dfc2f35ff363d40fe3e3a54d01821635295a",
+    "config/sources_v2.json": "8b2a32e97050b3b950baae783a1d4b33ba7ea814027268beb5a31e79d572e92a",
+    "config/input_context_policy_v1.json": "6a8ff06519feb291fe5848c06845e783cd1ea89eb7c77237c0513f56879c873b",
+    "config/controls_v1.json": "98da30626fb214375509dd52aa937d4814d37daaf4c9be434dfd3b997d5d8cad",
+    "config/output_schema_v1.json": "941ae5aaa72944a08ec245e629c29b9874f6d018d00a0df877bab6bb9a77e498",
+    "data/pipeline_v2/documents/pipeline_manifest.json": "97e2dcc2835b45a667d90e20c9f104607697828aabd8db5d258a2701d3ac23d8",
+    "data/pipeline_v2/index/embeddings.npz": "bd275e53c2ee80a8316f49dca34df340f7eba7d44008a3b984a704a151e0f09b",
+    "evaluation/week7_dev_cases.json": "ee1754aa79f29bb05bba2ced90d1f2a32b9146df5c98c61040145925bb7dadb6"
+  },
+  "hash_note": "text files calculated with LF line endings"
+}

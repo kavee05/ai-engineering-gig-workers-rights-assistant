@@ -6,7 +6,7 @@ An assistant that helps gig workers in Malaysia understand their rights under th
 
 **Course:** SAIA 3113 AI Engineering, Faculty of Artificial Intelligence, Universiti Teknologi Malaysia
 **Student:** Kaveetiran A/L Sitambaram (A24AI0038)
-**Status:** Week 6, integrated service V1 working
+**Status:** Week 7, V2 with retrieval working
 
 ---
 
@@ -102,7 +102,8 @@ ai-engineering-gig-workers-rights-assistant/
 │   ├── week3_pipeline_decisions.md  chunking comparison, stage contracts, failure points
 │   ├── week4_data_quality_report.md data quality and bias audit, quality-gate decision
 │   ├── week5_model_selection_decision_record.md  model comparison and decision (MSDR)
-│   └── week6_integration_report.md  prompts, guardrails, security tests, service V1
+│   ├── week6_integration_report.md  prompts, guardrails, security tests, service V1
+│   └── week7_v2_report.md           retrieval, V1 against V2
 ├── data/
 │   ├── sources.md                   official document list
 │   ├── week3_manifest.json          Part B lineage manifest
@@ -113,7 +114,10 @@ ai-engineering-gig-workers-rights-assistant/
 ├── config/        model settings, input policy, controls, output schema, version bundles
 ├── src/
 │   ├── knowledge.py                 live KESUMA download, version check and record rebuild
-│   └── ai_service.py                integrated service V1
+│   ├── ai_service.py                integrated service V1
+│   ├── knowledge_v2.py              six official files, BM and English records
+│   ├── retrieval.py                 keyword, embedding and hybrid search
+│   └── ai_service_v2.py             service V2, finds its own evidence
 ├── notebooks/     one notebook per week from Week 3 (run in Colab)
 ├── evaluation/    data quality checks, test questions and results per week
 ├── prompts/       prompt templates
@@ -130,7 +134,7 @@ ai-engineering-gig-workers-rights-assistant/
 | 4 | Data quality and responsible data practices | Done. Audited the Week 3 Part C output (138 records) on completeness, consistency, accuracy, timeliness and uniqueness. Both validation rules passed on all 138 records; found one heading defect (S01-37-01) and coverage gaps for BM text and the earnings slip and deduction determinations. **Quality gate: GO WITH CONDITIONS.** Outstanding actions: (1) fix the heading matcher, record pages per piece and add rule V3; (2) ingest Akta 872 (BM), the two Director General determinations and P.U.(A) 146/2026, then re-audit. | [`week4_data_quality_report.md`](docs/week4_data_quality_report.md), [`week4_audit_checks.py`](evaluation/week4_audit_checks.py) |
 | 5 | Model selection | Done. Compared five models and tested four on 10 new questions (5 English, 5 BM). **Selected `gemini-3.1-flash-lite`** (free tier): 9/10 correct, p90 1.10 s, about US$0.036 per 100 queries at the paid price. Backup: `gemini-3.5-flash-lite` (8/10). `gemini-3.8-flash` (7/10) and `gemma-4-31b-it` (2/10) lost points to 503 errors and timeouts. Claude Haiku 5.5 was Not Tested (paid). Outstanding: the Week 4 fixes, BM documents, a larger test set, and a paid tier or private host before real users. | [`week5_model_selection_decision_record.md`](docs/week5_model_selection_decision_record.md), [`week5_model_selection.ipynb`](notebooks/week5_model_selection.ipynb), [`week5_evaluation_results.csv`](evaluation/week5_evaluation_results.csv) |
 | 6 | AI integration | Done. Working service with `gemini-3.1-flash-lite` and prompt configuration V2, chosen from 3 configurations x 10 questions (9/10 correct). Security: 0 violations in 6 attack cases, 0 wrong refusals in 3 legitimate cases. Known issues: E04 answer is incomplete, timeouts made p90 23.89 s in the final run (NFR3 not met), evidence is still chosen by the caller. | [`week6_integration_report.md`](docs/week6_integration_report.md), [`ai_service.py`](src/ai_service.py), [`week6_ai_integration.ipynb`](notebooks/week6_ai_integration.ipynb), [`integration_bundle_v1.json`](config/integration_bundle_v1.json), [comparison](evaluation/week6_prompt_context_comparison.csv), [security](evaluation/week6_security_tests.csv), [integration](evaluation/week6_integration_results.csv) |
-| 7 | To be added | Planned | |
+| 7 | AI enhancement (V2) | Done, PROVISIONAL. Added retrieval over 308 audited BM and English records from six official files. Embedding search found the needed section in 24 of 24 development questions. V1 against V2: 9/10 and 8/10 with the original references, 9/10 with the updated E08 reference. Security 9/9 for both. p90 went from 23.89 s to 1.96 s. Known issue: E04 is still incomplete. | [`week7_v2_report.md`](docs/week7_v2_report.md), [`ai_service_v2.py`](src/ai_service_v2.py), [`week7_ai_enhancement.ipynb`](notebooks/week7_ai_enhancement.ipynb), [`week7_v2_bundle.json`](config/week7_v2_bundle.json), [functional tests](evaluation/week7_enhancement_checks.csv), [V1 against V2](evaluation/week7_v2_results.csv) |
 | 8 | To be added | Planned | |
 
 I will update this table every week as the project goes on.

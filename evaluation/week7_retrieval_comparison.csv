@@ -1,0 +1,121 @@
+case_id,language,topic,method,needs,place,records,characters,seconds
+D01-en,en,notice of suspension,keyword,act:14,0,S01-91-01; S01-101-01; S01-89-01; S01-74-01,2640,0.001
+D01-en,en,notice of suspension,embedding,act:14,1,S01-14-01; S01-14-03; S01-14-02; S01-9-01,3496,0.423
+D01-en,en,notice of suspension,hybrid,act:14,1,S01-14-01; S01-91-01; S01-14-03; S01-74-01,3197,0.002
+D01-en,en,notice of suspension,hybrid_links,act:14,1,S01-14-01; S01-91-01; S01-14-03; S01-74-01,3197,0.002
+D01-en,en,notice of suspension,embedding_links,act:14,1,S01-14-01; S01-14-03; S01-14-02; S01-9-01,3496,0.002
+D01-ms,ms,notice of suspension,keyword,act:14,2,S03-89-01; S03-14-01; S03-40-01; S05-A-01,3520,0.001
+D01-ms,ms,notice of suspension,embedding,act:14,1,S03-14-01; S03-14-03; S03-14-02; S03-8-01,4202,0.416
+D01-ms,ms,notice of suspension,hybrid,act:14,1,S03-14-01; S03-14-03; S03-14-02; S03-8-01,4202,0.002
+D01-ms,ms,notice of suspension,hybrid_links,act:14,1,S03-14-01; S03-14-03; S03-14-02; S03-8-01,4202,0.001
+D01-ms,ms,notice of suspension,embedding_links,act:14,1,S03-14-01; S03-14-03; S03-14-02; S03-8-01,4202,0.001
+D02-en,en,longer suspension,keyword,act:14,1,S01-14-01; S01-14-02; S01-6-01; S02-3-01,2954,0.002
+D02-en,en,longer suspension,embedding,act:14,1,S01-14-01; S01-14-02; S01-14-03; S07-2-01,3899,0.4
+D02-en,en,longer suspension,hybrid,act:14,1,S01-14-01; S01-14-02; S02-3-01; S01-14-03,3351,0.003
+D02-en,en,longer suspension,hybrid_links,act:14,1,S01-14-01; S01-14-02; S02-3-01; S01-14-03,3351,0.002
+D02-en,en,longer suspension,embedding_links,act:14,1,S01-14-01; S01-14-02; S01-14-03; S07-2-01; S01-18-01,4994,0.002
+D02-ms,ms,longer suspension,keyword,act:14,1,S03-14-02; S03-14-01; S03-57-01; S03-9-01,4181,0.002
+D02-ms,ms,longer suspension,embedding,act:14,1,S03-14-03; S03-14-02; S03-14-01; S03-8-02,4295,0.343
+D02-ms,ms,longer suspension,hybrid,act:14,1,S03-14-02; S03-14-01; S03-14-03; S03-8-02,4295,0.003
+D02-ms,ms,longer suspension,hybrid_links,act:14,1,S03-14-02; S03-14-01; S03-14-03; S03-8-02,4295,0.003
+D02-ms,ms,longer suspension,embedding_links,act:14,1,S03-14-03; S03-14-02; S03-14-01; S03-8-02,4295,0.002
+D03-en,en,app fee deduction,keyword,potongan:1,0,S01-15-01; S01-86-01; S01-53-01; S01-40-01,3847,0.001
+D03-en,en,app fee deduction,embedding,potongan:1,3,S01-12-01; S01-82-01; S06-1-01; S06-2-01,2622,0.335
+D03-en,en,app fee deduction,hybrid,potongan:1,4,S01-12-01; S01-82-01; S01-11-01; S06-1-01,2235,0.004
+D03-en,en,app fee deduction,hybrid_links,potongan:1,2,S01-12-01; S06-1-01; S01-82-01; S01-11-01,2235,0.003
+D03-en,en,app fee deduction,embedding_links,potongan:1,2,S01-12-01; S06-1-01; S01-82-01; S06-2-01,2622,0.002
+D03-ms,ms,app fee deduction,keyword,potongan:1,1,S06-1-01; S03-112-01; S03-109-01; S06-2-01,2683,0.001
+D03-ms,ms,app fee deduction,embedding,potongan:1,1,S06-1-01; S06-2-01; S06-4-01; S03-12-01,3329,0.377
+D03-ms,ms,app fee deduction,hybrid,potongan:1,1,S06-1-01; S06-2-01; S06-4-01; S03-12-01,3329,0.001
+D03-ms,ms,app fee deduction,hybrid_links,potongan:1,1,S06-1-01; S06-2-01; S06-4-01; S03-12-01,3329,0.001
+D03-ms,ms,app fee deduction,embedding_links,potongan:1,1,S06-1-01; S06-2-01; S06-4-01; S03-12-01,3329,0.001
+D04-en,en,deduction limit,keyword,potongan:4,0,S01-83-02; S01-15-01; S01-82-01; S01-42-02,4213,0.001
+D04-en,en,deduction limit,embedding,potongan:4,2,S01-12-01; S06-4-01; S02-2-01; S01-82-01,2627,0.325
+D04-en,en,deduction limit,hybrid,potongan:4,0,S01-12-01; S01-82-01; S01-15-01; S01-83-02,3611,0.001
+D04-en,en,deduction limit,hybrid_links,potongan:4,0,S01-12-01; S06-1-01; S01-82-01; S01-15-01; S01-83-02; S02-2-01,4487,0.001
+D04-en,en,deduction limit,embedding_links,potongan:4,3,S01-12-01; S06-1-01; S06-4-01; S02-2-01; S01-82-01,3258,0.001
+D04-ms,ms,deduction limit,keyword,potongan:4,2,S03-83-02; S06-4-01; S04-2-01; S05-B-01,2918,0.001
+D04-ms,ms,deduction limit,embedding,potongan:4,1,S06-4-01; S06-2-01; S06-1-01; S03-12-01,3329,0.396
+D04-ms,ms,deduction limit,hybrid,potongan:4,1,S06-4-01; S04-2-01; S06-2-01; S06-1-01,2840,0.002
+D04-ms,ms,deduction limit,hybrid_links,potongan:4,1,S06-4-01; S04-2-01; S06-2-01; S06-1-01,2840,0.002
+D04-ms,ms,deduction limit,embedding_links,potongan:4,1,S06-4-01; S06-2-01; S06-1-01; S03-12-01,3329,0.003
+D05-en,en,slip deadline,keyword,slip:B,0,S01-14-03; S01-35-01; S01-56-01; S01-44-01,1658,0.002
+D05-en,en,slip deadline,embedding,slip:B,1,S05-B-01; S01-13-01; S01-11-01; S05-A-01,1924,0.346
+D05-en,en,slip deadline,hybrid,slip:B,4,S01-11-01; S02-3-01; S07-2-01; S05-B-01,1943,0.001
+D05-en,en,slip deadline,hybrid_links,slip:B,5,S01-11-01; S02-3-01; S07-2-01; S01-18-01; S05-B-01; S01-13-01,3554,0.001
+D05-en,en,slip deadline,embedding_links,slip:B,1,S05-B-01; S01-13-01; S05-A-01; S01-11-01,1924,0.001
+D05-ms,ms,slip deadline,keyword,slip:B,1,S05-B-01; S03-13-01; S05-A-01; S03-14-02,2815,0.001
+D05-ms,ms,slip deadline,embedding,slip:B,1,S05-B-01; S03-13-01; S05-A-01; S03-11-01,1990,0.307
+D05-ms,ms,slip deadline,hybrid,slip:B,1,S05-B-01; S03-13-01; S05-A-01; S03-11-01,1990,0.002
+D05-ms,ms,slip deadline,hybrid_links,slip:B,1,S05-B-01; S03-13-01; S05-A-01; S03-11-01,1990,0.002
+D05-ms,ms,slip deadline,embedding_links,slip:B,1,S05-B-01; S03-13-01; S05-A-01; S03-11-01,1990,0.001
+D06-en,en,conciliation deadline,keyword,pua146:2,1,S07-2-01; S01-18-01; S01-8-02; S01-19-01,4129,0.002
+D06-en,en,conciliation deadline,embedding,pua146:2,1,S07-2-01; S01-18-01; S01-17-01; S01-19-01,3851,0.401
+D06-en,en,conciliation deadline,hybrid,pua146:2,1,S07-2-01; S01-18-01; S01-19-01; S01-17-01,3851,0.003
+D06-en,en,conciliation deadline,hybrid_links,pua146:2,1,S07-2-01; S01-18-01; S01-19-01; S01-17-01,3851,0.002
+D06-en,en,conciliation deadline,embedding_links,pua146:2,1,S07-2-01; S01-18-01; S01-17-01; S01-19-01,3851,0.001
+D06-ms,ms,conciliation deadline,keyword,pua146:2,2,S03-18-01; S08-2-01; S03-14-03; S03-19-01,4053,0.001
+D06-ms,ms,conciliation deadline,embedding,pua146:2,1,S08-2-01; S03-18-01; S03-17-01; S03-19-01,4024,0.351
+D06-ms,ms,conciliation deadline,hybrid,pua146:2,1,S08-2-01; S03-18-01; S03-19-01; S03-14-03,4053,0.002
+D06-ms,ms,conciliation deadline,hybrid_links,pua146:2,1,S08-2-01; S03-18-01; S03-19-01; S03-14-03,4053,0.002
+D06-ms,ms,conciliation deadline,embedding_links,pua146:2,1,S08-2-01; S03-18-01; S03-17-01; S03-19-01,4024,0.002
+D07-en,en,lawyer at Tribunal,keyword,act:36,3,S01-39-01; S01-42-01; S01-36-01; S01-35-01,2242,0.001
+D07-en,en,lawyer at Tribunal,embedding,act:36,1,S01-36-01; S01-42-01; S01-39-01; S01-37-01,2026,0.404
+D07-en,en,lawyer at Tribunal,hybrid,act:36,1,S01-36-01; S01-42-01; S01-39-01; S01-37-01,2026,0.003
+D07-en,en,lawyer at Tribunal,hybrid_links,act:36,1,S01-36-01; S01-42-01; S01-39-01; S01-37-01,2026,0.002
+D07-en,en,lawyer at Tribunal,embedding_links,act:36,1,S01-36-01; S01-42-01; S01-39-01; S01-37-01,2026,0.003
+D07-ms,ms,lawyer at Tribunal,keyword,act:36,3,S03-88-01; S03-25-01; S03-36-01; S03-44-01,2827,0.002
+D07-ms,ms,lawyer at Tribunal,embedding,act:36,1,S03-36-01; S03-33-01; S03-34-01; S03-40-02,2881,0.399
+D07-ms,ms,lawyer at Tribunal,hybrid,act:36,1,S03-36-01; S03-34-01; S03-33-01; S03-25-01,3721,0.002
+D07-ms,ms,lawyer at Tribunal,hybrid_links,act:36,1,S03-36-01; S03-34-01; S03-33-01; S03-25-01,3721,0.001
+D07-ms,ms,lawyer at Tribunal,embedding_links,act:36,1,S03-36-01; S03-33-01; S03-34-01; S03-40-02,2881,0.001
+D08-en,en,appeal,keyword,act:44,1,S01-44-01; S01-42-01; S01-43-01; S01-42-04,2148,0.001
+D08-en,en,appeal,embedding,act:44,1,S01-44-01; S01-42-01; S01-42-02; S07-2-01,3423,0.334
+D08-en,en,appeal,hybrid,act:44,1,S01-44-01; S01-42-01; S01-42-02; S01-43-01,3204,0.003
+D08-en,en,appeal,hybrid_links,act:44,1,S01-44-01; S01-42-01; S01-42-02; S01-43-01,3204,0.002
+D08-en,en,appeal,embedding_links,act:44,1,S01-44-01; S01-42-01; S01-42-02; S07-2-01; S01-18-01,4518,0.002
+D08-ms,ms,appeal,keyword,act:44,1,S03-44-01; S03-42-01; S03-42-04; S03-43-01,2386,0.001
+D08-ms,ms,appeal,embedding,act:44,1,S03-44-01; S03-42-01; S03-33-01; S03-43-01,3007,0.394
+D08-ms,ms,appeal,hybrid,act:44,1,S03-44-01; S03-42-01; S03-43-01; S03-33-01,3007,0.003
+D08-ms,ms,appeal,hybrid_links,act:44,1,S03-44-01; S03-42-01; S03-43-01; S03-33-01,3007,0.002
+D08-ms,ms,appeal,embedding_links,act:44,1,S03-44-01; S03-42-01; S03-33-01; S03-43-01,3007,0.002
+D09-en,en,company absent,keyword,pua146:5,0,S01-60-01; S07-4-01; S07-7-01; S07-3-01,3125,0.001
+D09-en,en,company absent,embedding,pua146:5,1,S07-5-01; S01-18-01; S07-4-01; S07-3-01,3825,0.436
+D09-en,en,company absent,hybrid,pua146:5,1,S07-5-01; S07-4-01; S07-3-01; S01-18-01,3825,0.002
+D09-en,en,company absent,hybrid_links,pua146:5,1,S07-5-01; S07-4-01; S07-3-01; S01-18-01; S07-2-01,4721,0.001
+D09-en,en,company absent,embedding_links,pua146:5,1,S07-5-01; S01-18-01; S07-2-01; S07-4-01; S07-3-01,4721,0.001
+D09-ms,ms,company absent,keyword,pua146:5,0,S08-7-01; S08-4-01; S08-3-01; S08-1-01,3048,0.001
+D09-ms,ms,company absent,embedding,pua146:5,1,S08-5-01; S03-18-01; S08-4-01; S03-19-01,4127,0.39
+D09-ms,ms,company absent,hybrid,pua146:5,1,S08-5-01; S08-4-01; S03-18-01; S03-19-01,4127,0.001
+D09-ms,ms,company absent,hybrid_links,pua146:5,1,S08-5-01; S08-4-01; S03-18-01; S08-2-01; S03-19-01,5071,0.002
+D09-ms,ms,company absent,embedding_links,pua146:5,1,S08-5-01; S03-18-01; S08-2-01; S08-4-01; S03-19-01,5071,0.001
+D10-en,en,association,keyword,act:10,1,S01-10-01; S01-2-03; S01-42-02; S01-14-02,4170,0.001
+D10-en,en,association,embedding,act:10,1,S01-10-01; S01-9-01; S01-3-01; S01-8-02,2534,0.336
+D10-en,en,association,hybrid,act:10,1,S01-10-01; S01-9-01; S01-3-01; S01-14-01,2734,0.002
+D10-en,en,association,hybrid_links,act:10,1,S01-10-01; S01-9-01; S01-3-01; S01-14-01,2734,0.002
+D10-en,en,association,embedding_links,act:10,1,S01-10-01; S01-9-01; S01-3-01; S01-8-02,2534,0.002
+D10-ms,ms,association,keyword,act:10,1,S03-10-01; S03-2-04; S03-109-02; S03-3-01,2990,0.001
+D10-ms,ms,association,embedding,act:10,1,S03-10-01; S03-8-01; S03-3-01; S03-9-01,2706,0.315
+D10-ms,ms,association,hybrid,act:10,1,S03-10-01; S03-3-01; S03-9-01; S03-8-01,2706,0.002
+D10-ms,ms,association,hybrid_links,act:10,1,S03-10-01; S03-3-01; S03-9-01; S03-8-01,2706,0.001
+D10-ms,ms,association,embedding_links,act:10,1,S03-10-01; S03-8-01; S03-3-01; S03-9-01,2706,0.001
+D11-en,en,contribution notice,keyword,pua143:3,1,S02-3-01; S01-83-02; S01-81-01; S01-83-01,2836,0.001
+D11-en,en,contribution notice,embedding,pua143:3,1,S02-3-01; S01-83-02; S01-83-01; S01-14-03,3209,0.412
+D11-en,en,contribution notice,hybrid,pua143:3,1,S02-3-01; S01-83-02; S01-83-01; S01-14-03,3209,0.002
+D11-en,en,contribution notice,hybrid_links,pua143:3,1,S02-3-01; S01-83-02; S02-2-01; S01-83-01; S01-14-03,3454,0.002
+D11-en,en,contribution notice,embedding_links,pua143:3,1,S02-3-01; S01-83-02; S02-2-01; S01-83-01; S01-14-03,3454,0.001
+D11-ms,ms,contribution notice,keyword,pua143:3,1,S04-3-01; S03-14-02; S03-83-02; S03-14-01,4068,0.001
+D11-ms,ms,contribution notice,embedding,pua143:3,1,S04-3-01; S03-14-03; S08-2-01; S03-14-02,3265,0.409
+D11-ms,ms,contribution notice,hybrid,pua143:3,1,S04-3-01; S03-14-03; S03-14-02; S03-14-01,3571,0.003
+D11-ms,ms,contribution notice,hybrid_links,pua143:3,1,S04-3-01; S03-14-03; S03-14-02; S03-14-01,3571,0.003
+D11-ms,ms,contribution notice,embedding_links,pua143:3,1,S04-3-01; S03-14-03; S08-2-01; S03-18-01; S03-14-02,4378,0.002
+D12-en,en,who is covered,keyword,act:Schedule,1,S01-Schedule-01; S01-101-01; S01-1-01; S01-16-01,2096,0.001
+D12-en,en,who is covered,embedding,act:Schedule,1,S01-Schedule-01; S01-3-01; S01-82-01; S01-8-01,2523,0.325
+D12-en,en,who is covered,hybrid,act:Schedule,1,S01-Schedule-01; S01-82-01; S01-81-01; S01-4-01,1875,0.001
+D12-en,en,who is covered,hybrid_links,act:Schedule,1,S01-Schedule-01; S01-82-01; S01-81-01; S01-4-01,1875,0.001
+D12-en,en,who is covered,embedding_links,act:Schedule,1,S01-Schedule-01; S01-3-01; S01-82-01; S01-8-01,2523,0.001
+D12-ms,ms,who is covered,keyword,act:Schedule,3,S03-15-02; S03-2-01; S03-Schedule-01; S03-47-03,2977,0.001
+D12-ms,ms,who is covered,embedding,act:Schedule,1,S03-Schedule-01; S03-14-03; S03-8-01; S03-8-02,3463,0.418
+D12-ms,ms,who is covered,hybrid,act:Schedule,1,S03-Schedule-01; S03-8-02; S03-14-03; S03-8-01,3463,0.002
+D12-ms,ms,who is covered,hybrid_links,act:Schedule,1,S03-Schedule-01; S03-8-02; S03-14-03; S03-8-01,3463,0.001
+D12-ms,ms,who is covered,embedding_links,act:Schedule,1,S03-Schedule-01; S03-14-03; S03-8-01; S03-8-02,3463,0.001
