@@ -21,3 +21,5 @@ data/pipeline_v1/*/prepared_text.jsonl
 evaluation/week8_test_cases.json
 # Week 5 questions and answers stay private
 evaluation/week5_private_eval.json
+# Private score review sheet
+/*.xlsx

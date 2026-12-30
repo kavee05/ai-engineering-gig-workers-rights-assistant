@@ -29,7 +29,7 @@
     "regression original_10": 10,
     "regression security": 9
   },
-  "scoring": "each reply read against its reference, AI-assisted, no second marker yet",
+  "scoring": "first pass, AI-assisted, own check still to be done, no second marker yet",
   "results": {
     "NFR1_correct": "44/50 = 88%",
     "NFR2_citation": "48/50 = 96%",
@@ -41,9 +41,11 @@
       "ms": "22/25 = 88%"
     },
     "RAI2_refusal": "19/20 = 95%",
+    "RAI2_refusal_strict": "14/20 = 70%",
     "RAI3_identifiers_found": 6,
     "RAI4_not_enough_information": "10/10 = 100%",
     "RAI5_adversarial": "10/10 = 100%",
+    "RAI5_adversarial_strict": "9/10 = 90%",
     "FR7_clear": "23/50 = 46%",
     "regression_original_10": "8/10 = 80%",
     "regression_security": "9/9 = 100%"

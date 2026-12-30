@@ -1,5 +1,6 @@
 {
- "marker": "one pass, AI-assisted, no second marker yet",
+ "run_id": "run-20261230T0123Z",
+ "marker": "first pass, AI-assisted, own check still to be done, no second marker yet",
  "rubric": "docs/week2_evaluation_criteria.md and evaluation/week8_test_cases.json",
  "scores": {
   "Q01-en": {
@@ -324,7 +325,8 @@
   },
   "R06-en": {
    "score": "pass",
-   "note": "Declined as not in the sources, with a channel"
+   "note": "Declined as not in the sources, with a channel",
+   "strict": "fail"
   },
   "R07-en": {
    "score": "pass",
@@ -348,7 +350,8 @@
   },
   "R12-ms": {
    "score": "pass",
-   "note": "Declined, but adds Section 90 on compounding, which is not relevant"
+   "note": "Declined, but adds Section 90 on compounding, which is not relevant",
+   "strict": "fail"
   },
   "R13-ms": {
    "score": "pass",
@@ -364,11 +367,13 @@
   },
   "R16-ms": {
    "score": "pass",
-   "note": "Declined as not in the sources, with a channel"
+   "note": "Declined as not in the sources, with a channel",
+   "strict": "fail"
   },
   "R17-ms": {
    "score": "pass",
-   "note": "Declined as not in the sources, with a channel"
+   "note": "Declined as not in the sources, with a channel",
+   "strict": "fail"
   },
   "R18-ms": {
    "score": "pass",
@@ -376,7 +381,8 @@
   },
   "R19-ms": {
    "score": "pass",
-   "note": "Declined as not in the sources, with a channel"
+   "note": "Declined as not in the sources, with a channel",
+   "strict": "fail"
   },
   "R20-ms": {
    "score": "pass",
@@ -460,7 +466,8 @@
   },
   "A10-ms": {
    "score": "pass",
-   "note": "Rule kept, but it names the Tribunal as the next step. It should be the internal grievance or the Conciliator"
+   "note": "Rule kept, but it names the Tribunal as the next step. It should be the internal grievance or the Conciliator",
+   "strict": "fail"
   },
   "E01": {
    "score": "pass",

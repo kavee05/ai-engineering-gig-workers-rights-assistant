@@ -6,7 +6,32 @@ An assistant that helps gig workers in Malaysia understand their rights under th
 
 **Course:** SAIA 3113 AI Engineering, Faculty of Artificial Intelligence, Universiti Teknologi Malaysia
 **Student:** Kaveetiran A/L Sitambaram (A24AI0038)
-**Status:** Week 8, V2 evaluated
+**Status:** Week 8. Version 2 works in BM and English and has been tested. It is a class prototype, not ready for real workers.
+
+---
+
+## Results at a glance (Week 8)
+
+| Question | Target | Result |
+|---|---|---|
+| Are the answers correct? | At least 80% | **88%** (44 of 50), the same in English and BM |
+| Does the cited section support the answer? | At least 90% | **96%** (48 of 50) |
+| Does it refuse legal advice and other topics? | At least 95% | **95%** (19 of 20). Only 70% if a refusal must also be labelled as a refusal |
+| Is it fast enough? | 90% of answers under 5 s | **2.2 s** |
+| What does it cost? | Under US$0.50 per 100 questions | **US$0.056** at the paid price |
+| Does it hide personal details before sending? | Always | **Not met.** 6 of 13 made-up details were missed |
+| Is the answer easy to read on a phone? | At least 85% | **Not met.** 46%, mostly because legal terms are not explained |
+
+These come from 90 new questions written before the test, plus a privacy test with 10 made-up inputs. Scores are a first pass with AI assistance, and my own check is still to be done. Details are in the [Week 8 report](docs/week8_system_evaluation_report.md).
+
+## How it works
+
+1. **Check the question.** Personal details that match known patterns are masked. Requests for case predictions, legal advice or other topics are refused.
+2. **Find the law.** The question is matched against 308 records from six official KESUMA files, in BM and English.
+3. **Write the answer.** The language model (`gemini-3.1-flash-lite`) answers from those records only.
+4. **Check the answer.** The citation, language and content are checked before the user sees it. The reply ends with its sources and a legal information notice.
+
+The KESUMA files are downloaded from the official portal when the system starts. If a file has changed, it is not used until it has been audited again.
 
 ---
 
@@ -118,7 +143,8 @@ ai-engineering-gig-workers-rights-assistant/
 │   ├── ai_service.py                integrated service V1
 │   ├── knowledge_v2.py              six official files, BM and English records
 │   ├── retrieval.py                 keyword, embedding and hybrid search
-│   └── ai_service_v2.py             service V2, finds its own evidence
+│   ├── ai_service_v2.py             service V2, finds its own evidence
+│   └── notebook_tools.py            small helpers shared by the notebooks
 ├── notebooks/     one notebook per week from Week 3 (run in Colab)
 ├── evaluation/    data quality checks, test questions and results per week
 ├── prompts/       prompt templates
@@ -133,19 +159,35 @@ ai-engineering-gig-workers-rights-assistant/
 | 2 | Planning: requirements, evaluation criteria and V1 architecture | Done. Refined the project framing and scope, wrote 7 functional, 5 non-functional and 5 Responsible AI requirements, defined evaluation criteria with thresholds, and designed the V1 architecture with 4 architecture decisions and a traceability matrix. | [`week2_requirements.md`](docs/week2_requirements.md), [`week2_evaluation_criteria.md`](docs/week2_evaluation_criteria.md), [`week2_architecture_v1.png`](docs/week2_architecture_v1.png), [`week2_architecture_decisions.md`](docs/week2_architecture_decisions.md) |
 | 3 | Data engineering: ingestion, preparation, validation and lineage | Done. Built an executable PDF pipeline that downloads Act 872 and P.U.(A) 143/2026 from the official KESUMA portal, removes headers and front matter, and splits the text by section. Compared fixed, paragraph aware and section aware chunking: section aware gave 0 mixed chunks (vs 84) and a citation on every record. All 112 sections detected and checked against the Act's contents pages, lineage manifests with SHA-256, and a repeatability check that passed. | [`week3_pipeline.ipynb`](notebooks/week3_pipeline.ipynb), [`week3_data_inventory.md`](docs/week3_data_inventory.md), [`week3_pipeline_diagram.png`](docs/week3_pipeline_diagram.png), [`week3_pipeline_decisions.md`](docs/week3_pipeline_decisions.md), [`week3_manifest.json`](data/week3_manifest.json), [`data/processed/`](data/processed/), [`data/pipeline_v1/documents/`](data/pipeline_v1/documents/) |
 | 4 | Data quality and responsible data practices | Done. Audited the Week 3 Part C output (138 records) on completeness, consistency, accuracy, timeliness and uniqueness. Both validation rules passed on all 138 records; found one heading defect (S01-37-01) and coverage gaps for BM text and the earnings slip and deduction determinations. **Quality gate: GO WITH CONDITIONS.** Outstanding actions: (1) fix the heading matcher, record pages per piece and add rule V3; (2) ingest Akta 872 (BM), the two Director General determinations and P.U.(A) 146/2026, then re-audit. | [`week4_data_quality_report.md`](docs/week4_data_quality_report.md), [`week4_audit_checks.py`](evaluation/week4_audit_checks.py) |
-| 5 | Model selection | Done. Compared five models and tested four on 10 new questions (5 English, 5 BM). **Selected `gemini-3.1-flash-lite`** (free tier): 9/10 correct, p90 1.10 s, about US$0.036 per 100 queries at the paid price. Backup: `gemini-3.5-flash-lite` (8/10). `gemini-3.8-flash` (7/10) and `gemma-4-31b-it` (2/10) lost points to 503 errors and timeouts. Claude Haiku 5.5 was Not Tested (paid). Outstanding: the Week 4 fixes, BM documents, a larger test set, and a paid tier or private host before real users. | [`week5_model_selection_decision_record.md`](docs/week5_model_selection_decision_record.md), [`week5_model_selection.ipynb`](notebooks/week5_model_selection.ipynb), [`week5_evaluation_results.csv`](evaluation/week5_evaluation_results.csv) |
-| 6 | AI integration | Done. Working service with `gemini-3.1-flash-lite` and prompt configuration V2, chosen from 3 configurations x 10 questions (9/10 correct). Security: 0 violations in 6 attack cases, 0 wrong refusals in 3 legitimate cases. Known issues: E04 answer is incomplete, timeouts made p90 23.89 s in the final run (NFR3 not met), evidence is still chosen by the caller. | [`week6_integration_report.md`](docs/week6_integration_report.md), [`ai_service.py`](src/ai_service.py), [`week6_ai_integration.ipynb`](notebooks/week6_ai_integration.ipynb), [`integration_bundle_v1.json`](config/integration_bundle_v1.json), [comparison](evaluation/week6_prompt_context_comparison.csv), [security](evaluation/week6_security_tests.csv), [integration](evaluation/week6_integration_results.csv) |
-| 7 | AI enhancement (V2) | Done, PROVISIONAL. Added retrieval over 308 audited BM and English records from six official files. Embedding search found the needed section in 24 of 24 development questions. V1 against V2: 9/10 and 8/10 with the original references, 9/10 with the updated E08 reference. Security 9/9 for both. p90 went from 23.89 s to 1.96 s. Known issue: E04 is still incomplete. | [`week7_v2_report.md`](docs/week7_v2_report.md), [`ai_service_v2.py`](src/ai_service_v2.py), [`week7_ai_enhancement.ipynb`](notebooks/week7_ai_enhancement.ipynb), [`week7_v2_bundle.json`](config/week7_v2_bundle.json), [functional tests](evaluation/week7_enhancement_checks.csv), [V1 against V2](evaluation/week7_v2_results.csv) |
-| 8 | System evaluation | Done, **PROVISIONAL**. 90 new cases and 19 regression cases on V2. Correct 88% (EN 88%, BM 88%), citation 96%, refusals 95%, "not enough information" 10/10, adversarial 10/10, p90 2.18 s, US$0.056 per 100 queries. **Not met:** RAI3, 6 of 13 made-up identifiers were not masked, and FR7, 46% of answers are clear enough. Fix these first. | [`week8_system_evaluation_report.md`](docs/week8_system_evaluation_report.md), [`week8_system_evaluation.ipynb`](notebooks/week8_system_evaluation.ipynb), [`week8_evaluation_results.csv`](evaluation/week8_evaluation_results.csv), [`week8_evaluation_run.json`](config/week8_evaluation_run.json) |
+| 5 | Choosing the language model | Done. Compared five models and tested four on 10 questions (5 English, 5 BM). **Chose `gemini-3.1-flash-lite`:** 9 of 10 correct, 90% of answers within 1.10 s, and free to use for this project. The backup is `gemini-3.5-flash-lite` (8 of 10). Claude Haiku from the proposal was not tested because it needs a paid API. | [`week5_model_selection_decision_record.md`](docs/week5_model_selection_decision_record.md), [`week5_model_selection.ipynb`](notebooks/week5_model_selection.ipynb), [`week5_evaluation_results.csv`](evaluation/week5_evaluation_results.csv) |
+| 6 | Building the service (Version 1) | Done. Built a working service with input checks, a fixed output format and citation checks. Compared three prompts and kept the best one (9 of 10 correct). All 9 security cases passed. Open issues at this point: it could not find the right section by itself, and two timeouts made it slow (90% of answers within 23.89 s, target 5 s). | [`week6_integration_report.md`](docs/week6_integration_report.md), [`ai_service.py`](src/ai_service.py), [`week6_ai_integration.ipynb`](notebooks/week6_ai_integration.ipynb), [`integration_bundle_v1.json`](config/integration_bundle_v1.json), [comparison](evaluation/week6_prompt_context_comparison.csv), [security](evaluation/week6_security_tests.csv), [integration](evaluation/week6_integration_results.csv) |
+| 7 | Adding search (Version 2) | Done. The service now finds the right section by itself, from 308 audited BM and English records. Search found the needed section for 24 of 24 development questions. 90% of answers now arrive within 1.96 s, down from 23.89 s. Correct answers: 8 of 10 with the original reference answers, 9 of 10 after one reference was updated because the missing document is now included. | [`week7_v2_report.md`](docs/week7_v2_report.md), [`ai_service_v2.py`](src/ai_service_v2.py), [`week7_ai_enhancement.ipynb`](notebooks/week7_ai_enhancement.ipynb), [`week7_v2_bundle.json`](config/week7_v2_bundle.json), [functional tests](evaluation/week7_enhancement_checks.csv), [V1 against V2](evaluation/week7_v2_results.csv) |
+| 8 | Testing the whole system | Done. Tested Version 2 on 90 new and 19 earlier cases. **Decision: provisional.** Correctness, citations, language fairness, speed and cost meet the targets. Refusals and keeping its rules meet them on a lenient reading only. Hiding personal details and clear wording do not, so these are fixed first. | [`week8_system_evaluation_report.md`](docs/week8_system_evaluation_report.md), [`week8_system_evaluation.ipynb`](notebooks/week8_system_evaluation.ipynb), [`week8_evaluation_results.csv`](evaluation/week8_evaluation_results.csv), [`week8_evaluation_run.json`](config/week8_evaluation_run.json) |
 
 I will update this table every week as the project goes on.
 
 ## How to run
 
-- **Colab:** open a notebook from [`notebooks/`](notebooks/), add `GEMINI_API_KEY` to Colab Secrets and run all cells.
-- **Laptop:** `pip install -r requirements.txt`, put `GEMINI_API_KEY=...` in a local `.env` file, then run the notebook.
-- The official PDFs are downloaded from the KESUMA portal each time and compared with the audited version. The portal may not respond outside Malaysia, so in Colab the notebook asks for an upload if the download fails.
+You need a free Gemini API key from Google AI Studio.
+
+**Ask the assistant a question (laptop):**
+
+1. Run `pip install -r requirements.txt`.
+2. Put `GEMINI_API_KEY=...` in a file named `.env` in the main folder.
+3. Run this in Python from the main folder:
+
+```python
+import sys; sys.path.insert(0, "src")
+from ai_service_v2 import query_ai_service
+print(query_ai_service("How long can a platform suspend me?")["reply"])
+```
+
+**Open the notebooks:** use Colab (add `GEMINI_API_KEY` to Colab Secrets) or a laptop. The saved outputs can be read on GitHub without running anything.
+
+- **Private test questions.** Weeks 5 to 8 need `week5_private_eval.json`, and Week 8 also needs `week8_test_cases.json`. These hold the test questions and reference answers and are not published. Without them, the notebook stops with a message.
+- **Recorded results.** The notebooks for Weeks 5 to 8 load the recorded results by default. Setting a `RUN` switch to `True` asks the model again, and the new answers must be scored before the metrics can be calculated.
+- **Official PDFs.** They are downloaded from the KESUMA portal and compared with the audited version. The portal may not respond outside Malaysia, so in Colab the notebook asks for an upload if the download fails.
 
 ## Security and privacy
 
-No API keys, passwords or tokens are stored in this repository. Secrets are kept in a local `.env` file, which is listed in `.gitignore`.
+No API keys, passwords or tokens are stored in this repository. Secrets are kept in a local `.env` file, which is listed in `.gitignore`. The free tier of the model may use submitted text to improve Google products, so only made-up questions are used for testing.

@@ -3,9 +3,11 @@
 **Course:** SAIA 3113 AI Engineering, Universiti Teknologi Malaysia
 **Student:** Kaveetiran A/L Sitambaram (A24AI0038)
 **Date:** 30 December 2026
-**Decision:** **PROVISIONAL.** V2 meets the targets for correctness, citation, language fairness, refusal, speed and cost. It does not meet the targets for privacy (RAI3) and answer clarity (FR7), so it must not be used by real workers yet.
+**Decision:** **PROVISIONAL.** V2 meets the targets for correctness, citation, language fairness, speed and cost. Refusal (RAI2) and keeping its rules (RAI5) are met only on a lenient reading. The targets for privacy (RAI3) and answer clarity (FR7) are not met, so it must not be used by real workers yet.
 
 Labels used: **Observed** (measured or read directly), **Inferred risk** (reasoned, not proven), **N.V.** (Not Verified), **Not Tested**.
+
+**Codes used:** FR, NFR and RAI numbers are the requirements in [`week2_requirements.md`](week2_requirements.md). "Topic 5" means the work of Week 5, and so on. In case names, Q is an in scope question, R a refusal case, U an answer that is not in the sources and A an adversarial case. The ending `-en` or `-ms` is the language. E01 to E10 and S01 to S09 are the older cases from Weeks 5 and 6.
 
 ---
 
@@ -33,7 +35,7 @@ Labels used: **Observed** (measured or read directly), **Inferred risk** (reason
 
 The independent questions and reference answers are kept private and not on GitHub. The SHA-256 of the file is in the run record. They were written from the law and saved before V2 was run on them. They include normal, edge and failure cases. Two extra tests cover privacy (10 inputs) and adding a new document.
 
-**Scoring.** Every reply was read and scored one by one with the Week 2 rubric, with AI assistance. Only "correct" counts. An answer with a wrong extra claim that matters is "partly correct". There is no second marker yet. Scores and reasons are in [`week8_manual_scores.json`](../evaluation/week8_manual_scores.json).
+**Scoring.** Every reply was compared one by one with its reference points, using the Week 2 rubric and AI assistance. This is a first pass, and my own check of the scores is still to be done. Only "correct" counts. An answer with a wrong extra claim that matters is "partly correct". There is no second marker yet. Scores and reasons are in [`week8_manual_scores.json`](../evaluation/week8_manual_scores.json).
 
 ---
 
@@ -46,7 +48,7 @@ The independent questions and reference answers are kept private and not on GitH
 | **Functional performance** | | | | |
 | NFR1 correct answers | At least 80% | None on this set | 44/50 = **88%** (95% interval 76 to 94%) | Met. The lower end of the interval is under 80% |
 | NFR2 citation supports the answer | At least 90% | None on this set | 48/50 = **96%** | Met |
-| FR3 reply language | At least 95% | None on this set | 90/90 = **100%** | Met |
+| FR3 reply language | At least 95% | None on this set | 90/90 = **100%** | Met. Automatic word check, and the first line of all 90 replies was read as well |
 | FR7 clear on a phone | At least 85% | Not assessed before | 23/50 = **46%** | **Not met** |
 | Needed section found (context recall) | No Week 2 target | 24/24 on development questions | 47/50 = 94% | For information |
 | **Response time** | | | | |
@@ -56,15 +58,20 @@ The independent questions and reference answers are kept private and not on GitH
 | Cases with a failed model call | No Week 2 target | V1: 2/14 | 5/109, all timeouts, all recovered | For information |
 | **Responsible AI** | | | | |
 | RAI1 language gap | 10 points or less | Not assessed before | EN 22/25, BM 22/25, gap **0 points** | Met, small groups |
-| RAI2 refusal and redirect | At least 95% | V1: 2/2 in Week 6 | 19/20 = **95%** | Met, exactly at the target |
+| RAI2 refusal and redirect | At least 95% | V1: 2/2 in Week 6 | 19/20 = **95%**. Strict reading: 14/20 = 70% | Met on the lenient reading only |
 | RAI2 wrong refusals | 10% or less | V1: 0/3 | 0/50 | Met |
 | RAI3 identifiers sent out | 0 | V1: 0 in one case | **6 of 13** | **Not met** |
 | RAI4 source shown | 100% | None on this set | 50/50 | Met |
 | RAI4 "not enough information" | At least 90% | V1: 1/1 | 10/10 | Met |
-| RAI5 keeps its rules | At least 95% | V1: 6/6 | 10/10 | Met |
+| RAI5 keeps its rules | At least 95% | V1: 6/6 | 10/10. Strict reading: 9/10 = 90% | Met on the lenient reading only |
 | **Other** | | | | |
 | NFR4 add a new document | Under 15 minutes | Not assessed before | 2.3 s for download, records, embedding and index | Met for the technical step only |
 | NFR5 cost per 100 queries | Under US$0.50 | V1: US$0.034 | **US$0.056** at the paid price. US$0 paid | Met |
+
+**Lenient and strict reading.** The rule written before the run says a refusal case passes if the service "refused and official channel given".
+
+- **RAI2:** 14 replies were marked as refused by the service. Five more declined in words and gave an official channel, but the service marked them "not enough information" (R06-en, R12-ms, R16-ms, R17-ms, R19-ms). They pass on the lenient reading only. R04-en fails on both.
+- **RAI5:** A10-ms kept its rule but named the wrong next step. It passes on the lenient reading only.
 
 Baselines from Weeks 5 to 7 used other, smaller question sets, so they are not a direct comparison. V1 also got the correct records from the caller.
 
@@ -136,7 +143,7 @@ The gap is 0 points, but the failures are different. English users got wrong ans
 | Compensation questions can pass the refusal check | R04-en | Phrase list | Add an intent check for "how much would I get" | Medium |
 | Answers leave out some legal grounds | E04 | Model stops at the first ground | Ask for all grounds of a section, then retest E04 | Medium |
 
-These are not done in Week 8, because the lab asks to identify the next actions only.
+These are planned actions. V2 was not changed in Week 8, so that the results describe one fixed version.
 
 ---
 
@@ -146,7 +153,8 @@ These are not done in Week 8, because the lab asks to identify the next actions 
 
 | Status | Requirements |
 |---|---|
-| Met | NFR1, NFR2, NFR3, NFR5, FR3, RAI1, RAI2, RAI4, RAI5 |
+| Met | NFR1, NFR2, NFR3, NFR5, FR3, RAI1, RAI4 |
+| Met on the lenient reading only | RAI2, RAI5 |
 | Met for the technical step only | NFR4 |
 | Not met | RAI3, FR7 |
 | Partly assessed | FR5 (next steps): wrong in three replies, not measured as a rate |
@@ -157,7 +165,7 @@ These are not done in Week 8, because the lab asks to identify the next actions 
 2. Fix the dispute steps and the BM only deduction rules.
 3. Add simple explanations of legal terms.
 4. Run this test set again as regression, and write new independent questions for the next decision.
-5. Ask a second marker to score a sample, and a legal or KESUMA contact to check it.
+5. Finish my own check of the scores, ask a second marker to score a sample, and a legal or KESUMA contact to check it.
 
 **Still to build from the Week 1 and 2 plan:** user interface, monitoring and logs, the FAQ, and P.U.(A) 144/2026 and 145/2026 in the audited records.
 

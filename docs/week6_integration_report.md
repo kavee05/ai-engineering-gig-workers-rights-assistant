@@ -7,6 +7,8 @@
 
 Labels used: **Observed** (measured or read directly), **Inferred risk** (reasoned, not proven), **N.V.** (Not Verified), **Not Tested**.
 
+**Codes used:** FR, NFR and RAI numbers are the requirements in [`week2_requirements.md`](week2_requirements.md). "Topic 5" means the work of Week 5, and so on. E01 to E10 are the 10 test questions from Week 5, S01 to S09 are security cases and F01 to F08 are checks with a fake model reply. In this report V1, V2 and V3 are prompt versions. The whole service built here is called V1 from Week 7 onwards.
+
 ---
 
 ## 1. Prior Decisions and Readiness
@@ -45,7 +47,7 @@ BM questions are answered from the English records, because the BM Act is still 
 
 ## 3. Configuration Comparison
 
-Only the prompt changes. Model, evidence, settings, schema and controls stay the same. All 3 x 10 planned cases were run once (`run-20261230T0051Z`), and I read every reply.
+Only the prompt changes. Model, evidence, settings, schema and controls stay the same. All 3 x 10 planned cases were run once (`run-20261230T0051Z`). Each answer was compared with its reference answer, with AI assistance. This is a first pass, and my own check of the scores is still to be done.
 
 | | V1 Basic | V2 Explicit | V3 Decomposed |
 |---|---|---|---|

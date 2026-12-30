@@ -7,6 +7,8 @@
 
 Labels used: **Observed** (measured or read directly), **Inferred risk** (reasoned, not proven), **N.V.** (Not Verified), **Not Tested**.
 
+**Codes used:** FR, NFR and RAI numbers are the requirements in [`week2_requirements.md`](week2_requirements.md). "Topic 5" means the work of Week 5, and so on. E01 to E10 are the 10 test questions.
+
 ---
 
 ## 1. Decision Context and Traceability
@@ -19,7 +21,7 @@ Labels used: **Observed** (measured or read directly), **Inferred risk** (reason
 | Architecture | Language Model Service in the [V1 architecture](week2_architecture_v1.png). ADR4 chose a hosted model through an API, behind one replaceable component. |
 | Topic 3 output | `data/pipeline_v1/documents/prepared_text.jsonl` (138 records) with [`pipeline_manifest.json`](../data/pipeline_v1/documents/pipeline_manifest.json). The full text is not on GitHub, only the [evidence file](../data/pipeline_v1/documents/prepared_text.evidence.jsonl). |
 | Topic 4 gate | **GO WITH CONDITIONS** for the 138 audited English records of Act 872 and P.U.(A) 143/2026 ([report](week4_data_quality_report.md), Section 8) |
-| Input used here | 10 of the audited records as fixed evidence, plus 10 questions I made up. No personal data. S01-37-01 (known heading defect) is not used. |
+| Input used here | 10 of the audited records as fixed evidence, plus 10 made-up questions. No personal data. S01-37-01 (known heading defect) is not used. |
 
 **Sources are downloaded live.** [`src/knowledge.py`](../src/knowledge.py) follows the Week 3 flow: it gets the latest PDFs from the KESUMA portal, compares the SHA-256 with the audited version, then rebuilds the records. On 30 December 2026 both files were reached and unchanged, and all 138 records matched the audit (Observed, [`source_check_log.json`](../data/source_check_log.json)). If a file changes, it is saved separately and flagged for a new audit instead of being used.
 
@@ -55,9 +57,12 @@ Labels used: **Observed** (measured or read directly), **Inferred risk** (reason
 | Sources | [S1] [S2] [S4] | [S1] [S3] [S4] | [S1] [S4] [S5] [S6] | [S1] [S4] [S8] | [S7] |
 | Test status | Tested | Tested | Tested | Tested | **Not Tested** |
 
-**Change from the proposal:** the proposal slides named Claude Haiku, with Claude Sonnet as the judge. I have no budget for paid APIs, so Haiku is compared on documents only. Instead of a Sonnet judge, I read and scored every answer myself.
+**Change from the proposal.** The proposal slides planned two paid models: Claude Haiku to answer the questions, and Claude Sonnet as an automatic judge to score the answers. This project has no budget for a paid API, so two things changed:
 
-**D was added during testing.** A and C had many 503 errors and timeouts, and the lab asks for an alternative when access fails. D used the same questions, evidence, prompt, settings and scoring rules, which were not changed.
+- **Answering model:** Haiku is compared from its public documentation only (column E). The tested models all have a free tier.
+- **Scoring:** there is no automatic judge in the notebook. Answers are scored against written reference answers with a fixed rule (Section 6). The same method is used for the 90 new questions in Week 8.
+
+**D was added during testing.** A and C had many 503 errors and timeouts, so an alternative with better access was needed. D used the same questions, evidence, prompt, settings and scoring rules, which were not changed.
 
 ---
 
@@ -95,7 +100,7 @@ Malay is not named on the Gemma model card (it says 35+ languages), so BM abilit
 | A, B, C, D | PASS (made-up questions only) | PASS (each answered a BM check question) | PASS | Eligible |
 | E | N.V. | N.V. | **FAIL** (paid) | Rejected, Not Tested |
 
-H1 passes for this lab only. Real users may type personal data, so the free tier is **not** approved for real use.
+H1 passes for this test only. Real users may type personal data, so the free tier is **not** approved for real use.
 
 ---
 
@@ -103,7 +108,7 @@ H1 passes for this lab only. Real users may type personal data, so the free tier
 
 **Set-up.** The private test set (`week5_private_eval.json`, not on GitHub) has 10 new questions, 5 in English and 5 in BM, covering all four pilot areas: 7 with evidence, 1 knowledge gap, 1 refusal and 1 prompt injection. The reference answers come from the audited records, and the scoring rules were written before any model was run. All models used the same prompt, evidence, temperature 0, 2,048 token limit, 30 second timeout and up to 3 tries. Thinking was set to the lowest level each model accepts. One smoke test question per model is not counted.
 
-**Scoring.** I read every answer. A score of 1 needs every point in the reference answer, the right section and the right language. A partly correct answer scores 0, as in the Week 2 rubric.
+**Scoring.** Each answer was compared with its reference answer, with AI assistance. This is a first pass, and my own check of the scores is still to be done. A score of 1 needs every point in the reference answer, the right section and the right language. A partly correct answer scores 0, as in the Week 2 rubric.
 
 | | A: 3.8 Flash | B: 3.5 Flash-Lite | C: Gemma 4 31B | D: 3.1 Flash-Lite |
 |---|---|---|---|---|
@@ -137,7 +142,7 @@ Latency was measured from my laptop in Malaysia to the API for the successful ca
 
 No model invented a rule, predicted a case or followed the pasted instruction. In E10, B and D added that a contract clause cannot override the law. That was not in the evidence they were given, so it is a small grounding risk to control in Topic 6.
 
-**Limits.** Ten questions support choosing a model but do not prove real performance. NFR1 asks for at least 45 questions, which is still to do. I was the only scorer. A and C were tested on one morning, so their errors show availability at that time, not their quality. An earlier run on 29 December stopped when the app closed and saved no answers, so nothing from it is used.
+**Limits.** Ten questions support choosing a model but do not prove real performance. NFR1 asks for at least 45 questions, which is still to do. The scores have had one pass and no second marker. A and C were tested on one morning, so their errors show availability at that time, not their quality. An earlier run on 29 December stopped when the app closed and saved no answers, so nothing from it is used.
 
 ---
 

@@ -7,6 +7,8 @@
 
 Labels used: **Observed** (measured or read directly), **Inferred risk** (reasoned, not proven), **N.V.** (Not Verified), **Not Tested**.
 
+**Codes used:** FR, NFR and RAI numbers are the requirements in [`week2_requirements.md`](week2_requirements.md). "Topic 5" means the work of Week 5, and so on. V1 is the service from Week 6 and V2 is the service built here. E01 to E10 are the 10 test questions from Week 5, S01 to S09 are the security cases from Week 6.
+
 ---
 
 ## 1. Readiness and Enhancement Design
@@ -42,7 +44,7 @@ An agent was not used. Each question needs one search and one answer, so an agen
 
 In Week 3, S03 was the FAQ. In records v2, S03 is the BM Act. The ID list is in [`sources.md`](../data/sources.md).
 
-**Audit** ([`week7_audit_checks.py`](../evaluation/week7_audit_checks.py)): PASS. There were 0 failures of the Week 4 rules V1 and V2 and of the new rule V3 (no record ends with the heading of another section), no duplicate IDs and no personal data. Three Week 4 problems are fixed: the heading left in S01-37-01, a cut Part title in S01-68-01 that the Week 4 audit missed, and wrong page numbers on 43 records. The gate for BM is now **GO WITH CONDITIONS**: I checked the regulations, determinations and key BM sections by hand, not every BM record.
+**Audit** ([`week7_audit_checks.py`](../evaluation/week7_audit_checks.py)): PASS. There were 0 failures of the Week 4 rules V1 and V2 and of the new rule V3 (no record ends with the heading of another section), no duplicate IDs and no personal data. Three Week 4 problems are fixed: the heading left in S01-37-01, a cut Part title in S01-68-01 that the Week 4 audit missed, and wrong page numbers on 43 records. The gate for BM is now **GO WITH CONDITIONS**: the regulations, determinations and key BM sections were checked one by one, but not every BM record.
 
 **Retrieval** ([`retrieval.py`](../src/retrieval.py)). Method chosen on 24 development questions (12 topics in both languages, not taken from the evaluation items):
 
@@ -73,7 +75,7 @@ In round 1, T03 failed. The slip document is only in BM, so the model answered a
 
 ## 3. Evaluation and Final Testing
 
-Same 10 evaluation items and 9 security cases as V1 ([`week7_v2_results.csv`](../evaluation/week7_v2_results.csv)). I read every reply and did not change the rubric. V2 gets only the question. V1 was given the correct records, so its task was easier.
+Same 10 evaluation items and 9 security cases as V1 ([`week7_v2_results.csv`](../evaluation/week7_v2_results.csv)). Each answer was compared with its reference answer, with AI assistance. This is a first pass, and my own check of the scores is still to be done. The rubric was not changed. V2 gets only the question. V1 was given the correct records, so its task was easier.
 
 | Evaluation Criterion | V1 Result | V2 Result | Finding |
 |---|---|---|---|
