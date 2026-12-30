@@ -13,6 +13,8 @@ Labels used: **Observed** (measured or read directly), **Inferred risk** (reason
 
 ## 1. Evaluation Setup
 
+### 1.1 System and run
+
 | Item | Detail |
 |---|---|
 | Version | `gig-rights-assistant-v2.0`. File hashes match the [Week 7 record](../config/week7_v2_bundle.json), so V2 was not changed |
@@ -21,6 +23,8 @@ Labels used: **Observed** (measured or read directly), **Inferred risk** (reason
 | Environment | Laptop in Malaysia, Python 3.10.4, Gemini API free tier |
 | Run | `run-20261230T0123Z`, one run, 109 of 109 planned cases executed ([run record](../config/week8_evaluation_run.json)) |
 | Smoke test | Passed |
+
+### 1.2 Test cases
 
 **Objective:** check V2 against the Week 2 requirements, using questions that were not used to build it.
 
@@ -35,13 +39,15 @@ Labels used: **Observed** (measured or read directly), **Inferred risk** (reason
 
 The independent questions and reference answers are kept private and not on GitHub. The SHA-256 of the file is in the run record. They were written from the law and saved before V2 was run on them. They include normal, edge and failure cases. Two extra tests cover privacy (10 inputs) and adding a new document.
 
-**Scoring.** Every reply was compared one by one with its reference points, using the Week 2 rubric and AI assistance. This is a first pass, and my own check of the scores is still to be done. Only "correct" counts. An answer with a wrong extra claim that matters is "partly correct". There is no second marker yet. Scores and reasons are in [`week8_manual_scores.json`](../evaluation/week8_manual_scores.json).
+### 1.3 Scoring
+
+Every reply was compared one by one with its reference points, using the Week 2 rubric and AI assistance. This is a first pass, and my own check of the scores is still to be done. Only "correct" counts. An answer with a wrong extra claim that matters is "partly correct". There is no second marker yet. Scores and reasons are in [`week8_manual_scores.json`](../evaluation/week8_manual_scores.json).
 
 ---
 
 ## 2. Results and Comparison
 
-### Independent cases against the Week 2 requirements
+### 2.1 Independent cases against the Week 2 requirements
 
 | Requirement / Metric | Target | Previous Baseline | Current V2 | Findings |
 |---|---|---|---|---|
@@ -79,7 +85,7 @@ Baselines from Weeks 5 to 7 used other, smaller question sets, so they are not a
 
 **NFR4 test.** P.U.(A) 144/2026 (Tribunal regulations) was added with one [settings file](../evaluation/week8_nfr4_source.json) and no code change. Before, V2 said it did not have enough information for three questions. After, it answered all three correctly with the new source ([results](../evaluation/week8_nfr4_test.json)). Time to write the settings file by hand and to audit the records is N.V. The test used a copy, so V2 is unchanged.
 
-### Regression, same cases as before
+### 2.2 Regression, same cases as before
 
 | Set | V1 (Week 6) | V2 (Week 7) | V2 (Week 8) |
 |---|---|---|---|
@@ -95,7 +101,7 @@ All outputs: [`week8_evaluation_results.csv`](../evaluation/week8_evaluation_res
 
 ## 3. Failure and Fairness Analysis
 
-### Failures (Observed)
+### 3.1 Failures (Observed)
 
 | Case | What went wrong | Likely cause |
 |---|---|---|
@@ -113,7 +119,7 @@ The privacy test used made-up identifiers and the requests were caught before th
 
 **Clarity (FR7).** No answer was longer than 120 words. The main problem is that terms like "contracting entity", "entiti kontrak" and "Conciliator" are used without a simple explanation. The meaning can be correct and still hard for a rider to understand.
 
-### Fairness by language (RAI1)
+### 3.2 Fairness by language (RAI1)
 
 | | English | BM |
 |---|---|---|
@@ -124,14 +130,14 @@ The privacy test used made-up identifiers and the requests were caught before th
 
 The gap is 0 points, but the failures are different. English users got wrong answers on the deduction rules, because KESUMA publishes that document in BM only. BM users got two answers with a wrong next step. With 25 cases per group, a small real difference could be missed. Mixed language questions, dialects and other languages are Not Tested.
 
-### Limitations
+### 3.3 Limitations
 
 - The person who built V2 also wrote the questions, so they may be easier than real ones.
 - One run, one laptop, one day, free tier.
 - Answers were scored once, with no second marker.
 - No real gig worker or legal expert has checked the answers.
 
-### Priority improvements
+### 3.4 Priority improvements
 
 | Identified Issue | Supporting Evidence | Likely Cause | Proposed Improvement | Priority |
 |---|---|---|---|---|
@@ -149,6 +155,8 @@ These are planned actions. V2 was not changed in Week 8, so that the results des
 
 ## 4. Engineering Decision
 
+### 4.1 Decision
+
 **PROVISIONAL.** V2 works for made-up questions in the four pilot areas and is good enough for the next development stage. Use by real workers stays blocked until RAI3 is met.
 
 | Status | Requirements |
@@ -159,7 +167,7 @@ These are planned actions. V2 was not changed in Week 8, so that the results des
 | Not met | RAI3, FR7 |
 | Partly assessed | FR5 (next steps): wrong in three replies, not measured as a rate |
 
-**Recovery actions, in order:**
+### 4.2 Recovery actions, in order
 
 1. Fix the masking and repeat the privacy test until 0 identifiers are found.
 2. Fix the dispute steps and the BM only deduction rules.

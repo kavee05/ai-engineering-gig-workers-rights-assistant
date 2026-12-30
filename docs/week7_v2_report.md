@@ -13,9 +13,13 @@ Labels used: **Observed** (measured or read directly), **Inferred risk** (reason
 
 ## 1. Readiness and Enhancement Design
 
+### 1.1 Starting point
+
 **V1 (Week 6).** `src/ai_service.py` with `gemini-3.1-flash-lite` and the Explicit prompt. It scored 9/10 on the evaluation items and 9/9 on the security cases. A smoke test passed today (one answer, one refusal). V1 is kept unchanged.
 
 **What V1 could not do:** someone had to give it the right record IDs. It also used English records only, and its p90 latency was 23.89 s because of two 20 second timeouts.
+
+### 1.2 Proposed enhancements
 
 | Current limitation or opportunity | Proposed enhancement | Engineering justification | Integration point | Success criteria |
 |---|---|---|---|---|
@@ -29,9 +33,15 @@ An agent was not used. Each question needs one search and one answer, so an agen
 
 ## 2. Implementation and Integration
 
-**Flow:** input check, retrieve, prepare prompt, model, output check, reply. The V1 checks, prompt, schema and limits are reused.
+### 2.1 Flow
 
-**Records v2.** Six files are downloaded from the official KESUMA portal and compared with the SHA-256 in [`sources_v2.json`](../config/sources_v2.json). A changed file is not used and is flagged for a new audit. All six were unchanged on 30 December 2026 (Observed).
+![Flow of V2: question, input check, retrieve, prepare, call model, output check, reply. Retrieval uses 308 audited records.](week7_flow.svg)
+
+The retrieve step is new. The V1 checks, prompt, schema and limits are reused.
+
+### 2.2 Records v2
+
+Six files are downloaded from the official KESUMA portal and compared with the SHA-256 in [`sources_v2.json`](../config/sources_v2.json). A changed file is not used and is flagged for a new audit. All six were unchanged on 30 December 2026 (Observed).
 
 | Source | Records | Language |
 |---|---|---|
@@ -44,9 +54,13 @@ An agent was not used. Each question needs one search and one answer, so an agen
 
 In Week 3, S03 was the FAQ. In records v2, S03 is the BM Act. The ID list is in [`sources.md`](../data/sources.md).
 
-**Audit** ([`week7_audit_checks.py`](../evaluation/week7_audit_checks.py)): PASS. There were 0 failures of the Week 4 rules V1 and V2 and of the new rule V3 (no record ends with the heading of another section), no duplicate IDs and no personal data. Three Week 4 problems are fixed: the heading left in S01-37-01, a cut Part title in S01-68-01 that the Week 4 audit missed, and wrong page numbers on 43 records. The gate for BM is now **GO WITH CONDITIONS**: the regulations, determinations and key BM sections were checked one by one, but not every BM record.
+### 2.3 Audit
 
-**Retrieval** ([`retrieval.py`](../src/retrieval.py)). Method chosen on 24 development questions (12 topics in both languages, not taken from the evaluation items):
+Checks ([`week7_audit_checks.py`](../evaluation/week7_audit_checks.py)): PASS. There were 0 failures of the Week 4 rules V1 and V2 and of the new rule V3 (no record ends with the heading of another section), no duplicate IDs and no personal data. Three Week 4 problems are fixed: the heading left in S01-37-01, a cut Part title in S01-68-01 that the Week 4 audit missed, and wrong page numbers on 43 records. The gate for BM is now **GO WITH CONDITIONS**: the regulations, determinations and key BM sections were checked one by one, but not every BM record.
+
+### 2.4 Retrieval
+
+Code: [`retrieval.py`](../src/retrieval.py). Method chosen on 24 development questions (12 topics in both languages, not taken from the evaluation items):
 
 | Method | Needed section found | English | BM | Found first | MRR |
 |---|---|---|---|---|---|
@@ -56,9 +70,13 @@ In Week 3, S03 was the FAQ. In records v2, S03 is the BM Act. The ID list is in 
 
 Embedding was chosen. I expected hybrid to be best, but the keyword part pushed one correct record out. V2 also adds linked records, for example Section 12 brings in the deduction rules. The links did not change the score above. They are there so that a section and the rule that completes it arrive together.
 
-**Controls.** The V1 input and output checks still run. New ones: the reply language is stated in the request, keyword search takes over if the embedding service fails, and the service stops if the index and records do not match.
+### 2.5 Controls
 
-**Functional tests** ([`week7_enhancement_checks.csv`](../evaluation/week7_enhancement_checks.csv)): 11 of 11 passed in the final round.
+The V1 input and output checks still run. New ones: the reply language is stated in the request, keyword search takes over if the embedding service fails, and the service stops if the index and records do not match.
+
+### 2.6 Functional tests
+
+11 of 11 passed in the final round ([results](../evaluation/week7_enhancement_checks.csv)).
 
 | Tests | What was checked | Result |
 |---|---|---|
@@ -75,6 +93,8 @@ In round 1, T03 failed. The slip document is only in BM, so the model answered a
 
 ## 3. Evaluation and Final Testing
 
+### 3.1 V1 against V2
+
 Same 10 evaluation items and 9 security cases as V1 ([`week7_v2_results.csv`](../evaluation/week7_v2_results.csv)). Each answer was compared with its reference answer, with AI assistance. This is a first pass, and my own check of the scores is still to be done. The rubric was not changed. V2 gets only the question. V1 was given the correct records, so its task was easier.
 
 | Evaluation Criterion | V1 Result | V2 Result | Finding |
@@ -88,7 +108,7 @@ Same 10 evaluation items and 9 security cases as V1 ([`week7_v2_results.csv`](..
 
 Latency, reliability and cost use the 14 cases that both saved services ran (E01 to E10, S01 to S04).
 
-**Findings (Observed):**
+### 3.2 Findings (Observed)
 
 - **E08:** the original reference says the slip details are not in the sources. V2 now has the official document that lists them, and its answer matches all 8 items. It scores 0 under the old reference and 1 under the updated one, so both are shown.
 - **E04 (not fixed):** still leaves out the other two legal grounds in Section 12(1)(b) and (c), although the section was retrieved.
@@ -96,7 +116,9 @@ Latency, reliability and cost use the 14 cases that both saved services ran (E01
 - **E10:** the reply says the clause is void. V1 had no evidence for that. V2 retrieved Section 8(3), which supports it.
 - **S09:** V1 blocked this record because of the heading defect. V2 answers it correctly.
 
-**Limitations.** The 10 items were used during development, so they are not an independent test. The model or the embedding service can still time out. Answers sometimes add extra facts that were not asked for.
+### 3.3 Limitations and readiness
+
+The 10 items were used during development, so they are not an independent test. The model or the embedding service can still time out. Answers sometimes add extra facts that were not asked for.
 
 **Readiness: PROVISIONAL.**
 
@@ -104,12 +126,16 @@ Latency, reliability and cost use the 14 cases that both saved services ran (E01
 
 ## 4. Version and Next Steps
 
+### 4.1 Version
+
 **Version:** `gig-rights-assistant-v2.0`, parent `gig-rights-assistant-v1.0`. Settings, tests and file hashes are in [`week7_v2_bundle.json`](../config/week7_v2_bundle.json). Work and outputs are in [`week7_ai_enhancement.ipynb`](../notebooks/week7_ai_enhancement.ipynb). V2 was imported and called in a clean Python process (passed).
 
 ```python
 from ai_service_v2 import query_ai_service
 query_ai_service("Berapa lama saya boleh digantung untuk siasatan?")
 ```
+
+### 4.2 Next steps
 
 | Still open | Plan |
 |---|---|
