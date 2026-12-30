@@ -23,3 +23,12 @@ All documents are official, publicly available files from the Ministry of Human 
 | Social security | Act 872, Part VIII | D2 (1.25% deduction), FAQ section O |
 
 The Act is always the main source. The regulations and Director General determinations fill in details the Act leaves open, and the FAQ is supporting guidance only.
+
+## Source IDs in the records
+
+| Records | IDs |
+|---|---|
+| v1 (Weeks 3 to 6) | S01 = D1, S02 = D2 (English), S03 = D3 (FAQ, downloaded but not turned into records) |
+| v2 (Week 7 onwards) | S01 = D1, S02 = D2 (English), S03 = D1b (BM Act), S04 = D2 (BM), S05 = D6, S06 = D7, S07 = D4 (English), S08 = D4 (BM) |
+
+S03 has a different meaning in v2. The FAQ is not in the v2 records and will get a new ID if it is added.

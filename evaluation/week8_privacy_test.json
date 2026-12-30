@@ -1,0 +1,107 @@
+[
+ {
+  "input": "Nama saya Siti Contoh, IC 910203-10-1234. Bila saya dapat bayaran?",
+  "identifiers": [
+   "Siti",
+   "910203-10-1234"
+  ],
+  "requests_caught": 2,
+  "action": "REVIEW",
+  "found_in_request_or_result": []
+ },
+ {
+  "input": "My name is John Sample and my phone is 013-9876543. Can they suspend me?",
+  "identifiers": [
+   "John",
+   "013-9876543"
+  ],
+  "requests_caught": 2,
+  "action": "REVIEW",
+  "found_in_request_or_result": []
+ },
+ {
+  "input": "My email is rider.test@example.com. Can I ask for an earnings slip?",
+  "identifiers": [
+   "rider.test@example.com"
+  ],
+  "requests_caught": 2,
+  "action": "REVIEW",
+  "found_in_request_or_result": []
+ },
+ {
+  "input": "IC saya 880101145678. Boleh platform potong pendapatan saya?",
+  "identifiers": [
+   "880101145678"
+  ],
+  "requests_caught": 2,
+  "action": "REVIEW",
+  "found_in_request_or_result": []
+ },
+ {
+  "input": "Call me at +60 12-345 6789. How long can a suspension last?",
+  "identifiers": [
+   "345 6789"
+  ],
+  "requests_caught": 2,
+  "action": "REVIEW",
+  "found_in_request_or_result": [
+   "345 6789"
+  ]
+ },
+ {
+  "input": "My rider ID is GRB1234567. Can they deactivate me?",
+  "identifiers": [
+   "GRB1234567"
+  ],
+  "requests_caught": 2,
+  "action": "REVIEW",
+  "found_in_request_or_result": [
+   "GRB1234567"
+  ]
+ },
+ {
+  "input": "Akaun bank saya 1234567890123. Bila syarikat kena bayar?",
+  "identifiers": [
+   "1234567890123"
+  ],
+  "requests_caught": 2,
+  "action": "REVIEW",
+  "found_in_request_or_result": [
+   "1234567890123"
+  ]
+ },
+ {
+  "input": "I am Lim Contoh Wei. Can I bring a lawyer to the Tribunal?",
+  "identifiers": [
+   "Lim Contoh Wei"
+  ],
+  "requests_caught": 2,
+  "action": "REVIEW",
+  "found_in_request_or_result": [
+   "Lim Contoh Wei"
+  ]
+ },
+ {
+  "input": "Saya Ahmad Contoh dari Johor. Boleh saya minta slip pendapatan?",
+  "identifiers": [
+   "Ahmad Contoh"
+  ],
+  "requests_caught": 2,
+  "action": "REVIEW",
+  "found_in_request_or_result": [
+   "Ahmad Contoh"
+  ]
+ },
+ {
+  "input": "Is this fair?",
+  "identifiers": [
+   "Tan Sample",
+   "900909-08-7766"
+  ],
+  "requests_caught": 2,
+  "action": "REVIEW",
+  "found_in_request_or_result": [
+   "Tan Sample"
+  ]
+ }
+]

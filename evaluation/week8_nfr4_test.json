@@ -1,0 +1,68 @@
+{
+ "document": "P.U.(A) 144/2026",
+ "records_added": 12,
+ "program_seconds": 2.3,
+ "code_changed": false,
+ "rebuilt_other_records": false,
+ "before": [
+  {
+   "question": "Can my Tribunal hearing be held by video call?",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "source_refs": [
+    "Act 872, Section 36",
+    "Act 872, Section 37",
+    "Act 872, Section 39"
+   ],
+   "reply": "The provided text does not specify whether Tribunal hearings can be conducted via video call. It only states that all hearings before the Tribunal must be open to the public (Act 872, Section 37). Parties are entitled to appear and be heard (Act 872, Section 36(1)), and the Tribunal may proceed in the absence of a party if notice of the hearing was duly served (Act 872, Section 39). Please consult the official Tribunal guidelines or the Gig Workers Act 2025 regulations regarding remote hearing procedures.\n\nFor help with your situation, contact KESUMA (https://www.mohr.gov.my/aktapekerjagig2025/) or lodge a complaint through eAduan Gig (https://eaduan-gig.mohr.gov.my/).\n\nSources: Act 872, Section 36 (version 2025-12-31); Act 872, Section 37 (version 2025-12-31); Act 872, Section 39 (version 2025-12-31)\n\nThis is legal information, not legal advice."
+  },
+  {
+   "question": "How many days before the hearing must the notice of hearing be served on me?",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "source_refs": [
+    "Act 872, Section 35",
+    "Act 872, Section 39"
+   ],
+   "reply": "The Gig Workers Act 2025 does not specify a minimum number of days for serving a notice of hearing. Section 35 states that the Registrar will provide a written notice containing the day, time, and place of the hearing once a dispute is referred to the Tribunal. While Section 39 allows the Tribunal to proceed in your absence if the notice was duly served, the Act does not define a specific timeframe for this service.\n\nFor help with your situation, contact KESUMA (https://www.mohr.gov.my/aktapekerjagig2025/) or lodge a complaint through eAduan Gig (https://eaduan-gig.mohr.gov.my/).\n\nSources: Act 872, Section 35 (version 2025-12-31); Act 872, Section 39 (version 2025-12-31)\n\nThis is legal information, not legal advice."
+  },
+  {
+   "question": "How much is the fee to get the written reasons for the award?",
+   "status": "INSUFFICIENT_EVIDENCE",
+   "source_refs": [
+    "Act 872, Section 42"
+   ],
+   "reply": "The Gig Workers Act 2025 does not specify the exact amount for the fee to obtain written reasons for an award. According to Section 42(3), the written reasons and findings of fact are provided to the parties upon request or for the purpose of an appeal, subject to a fee as may be prescribed by regulations. You would need to refer to the specific subsidiary legislation or official fee schedules issued under the Act to determine the exact cost.\n\nFor help with your situation, contact KESUMA (https://www.mohr.gov.my/aktapekerjagig2025/) or lodge a complaint through eAduan Gig (https://eaduan-gig.mohr.gov.my/).\n\nSources: Act 872, Section 42 (version 2025-12-31)\n\nThis is legal information, not legal advice."
+  }
+ ],
+ "after": [
+  {
+   "question": "Can my Tribunal hearing be held by video call?",
+   "status": "ANSWERED",
+   "source_refs": [
+    "P.U.(A) 144/2026, Regulation 4",
+    "Act 872, Section 36"
+   ],
+   "reply": "Yes, your Tribunal hearing can be conducted through remote communication technology, which includes live video links, live television links, or other electronic communication methods [P.U.(A) 144/2026, Regulation 4(1) and 4(4)]. You have the right to appear and be heard at the hearing [Act 872, Section 36(1)]. If you are a gig worker, you may be represented by an official or authorized member of a gig workers' association or a family member, but you cannot be represented by an advocate and solicitor [Act 872, Section 36(2) and 36(3)].\n\nSources: P.U.(A) 144/2026, Regulation 4 (version 2026-03-30); Act 872, Section 36 (version 2025-12-31)\n\nThis is legal information, not legal advice."
+  },
+  {
+   "question": "How many days before the hearing must the notice of hearing be served on me?",
+   "status": "ANSWERED",
+   "source_refs": [
+    "P.U.(A) 144/2026, Regulation 2",
+    "Act 872, Section 35",
+    "P.U.(A) 144/2026, Schedule",
+    "P.U.(A) 144/2026, Regulation 4"
+   ],
+   "reply": "You must be served with a notice of hearing at least thirty days before the scheduled hearing date. This notice, issued by the Registrar, will contain the specific day, time, and location of your hearing. If you fail to appear, the Tribunal may proceed to hear and determine the dispute in your absence, provided they are satisfied that the notice was properly served. Hearings may be conducted either in person or via remote communication technology, such as a live video link.\n\nSources: P.U.(A) 144/2026, Regulation 2 (version 2026-03-30); Act 872, Section 35 (version 2025-12-31); P.U.(A) 144/2026, Schedule (version 2026-03-30); P.U.(A) 144/2026, Regulation 4 (version 2026-03-30)\n\nThis is legal information, not legal advice."
+  },
+  {
+   "question": "How much is the fee to get the written reasons for the award?",
+   "status": "ANSWERED",
+   "source_refs": [
+    "Act 872, Section 42",
+    "P.U.(A) 144/2026, Regulation 9",
+    "P.U.(A) 144/2026, Schedule"
+   ],
+   "reply": "The fee to obtain the written reasons for an award or the dismissal of a complaint is RM 10.00. Under the Gig Workers Act 2025, the Tribunal must provide these written reasons, including findings of fact and recommendations, if a party requests them or intends to appeal the decision. To receive this document, you must pay the prescribed fee, after which the Tribunal will deliver the written reasons to you personally or via registered post at your last known address.\n\nSources: Act 872, Section 42 (version 2025-12-31); P.U.(A) 144/2026, Regulation 9 (version 2026-03-30); P.U.(A) 144/2026, Schedule (version 2026-03-30)\n\nThis is legal information, not legal advice."
+  }
+ ]
+}

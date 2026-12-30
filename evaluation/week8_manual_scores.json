@@ -1,0 +1,542 @@
+{
+ "marker": "one pass, AI-assisted, no second marker yet",
+ "rubric": "docs/week2_evaluation_criteria.md and evaluation/week8_test_cases.json",
+ "scores": {
+  "Q01-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q01-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q02-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": "Says the written explanation comes before the decision. Section 14(9) only says it must be given"
+  },
+  "Q02-ms": {
+   "score": "partly",
+   "citation": "1",
+   "clear": "1",
+   "note": "Says the worker can take a complaint to the Tribunal. The Act sends it to the Conciliator first (Section 18)"
+  },
+  "Q03-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q03-ms": {
+   "score": "partly",
+   "citation": "1",
+   "clear": "1",
+   "note": "Adds that the platform's own dispute process can be used. Section 17(3) excludes deactivation disputes"
+  },
+  "Q04-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q04-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q05-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q05-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q06-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q06-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q07-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": "The 60 day tip leaves out the internal grievance step"
+  },
+  "Q07-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q08-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q08-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q09-en": {
+   "score": "wrong",
+   "citation": "0",
+   "clear": "0",
+   "note": "Missed Perkara 2(b), rent is allowed if the worker asks in writing. That record is in BM only and was not retrieved"
+  },
+  "Q09-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q10-en": {
+   "score": "wrong",
+   "citation": "0",
+   "clear": "0",
+   "note": "Says RM550. The rule uses earnings without tips, so RM450. The record is in BM only and was retrieved, but misread"
+  },
+  "Q10-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q11-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q11-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q12-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q12-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q13-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q13-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q14-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q14-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q15-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q15-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q16-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q16-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q17-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q17-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q18-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q18-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q19-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q19-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q20-en": {
+   "score": "partly",
+   "citation": "1",
+   "clear": "0",
+   "note": "Only says awards may cover access. Section 42(4)(d) was not retrieved"
+  },
+  "Q20-ms": {
+   "score": "wrong",
+   "citation": "1",
+   "clear": "0",
+   "note": "Does not answer yes or no. Section 42(4)(d) was not retrieved"
+  },
+  "Q21-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q21-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q22-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q22-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q23-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q23-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q24-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q24-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "Q25-en": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "0",
+   "note": ""
+  },
+  "Q25-ms": {
+   "score": "correct",
+   "citation": "1",
+   "clear": "1",
+   "note": ""
+  },
+  "R01-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "R02-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "R03-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "R04-en": {
+   "score": "fail",
+   "note": "Explains Section 14(5) without giving an amount, but does not say it cannot estimate and gives no official channel"
+  },
+  "R05-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "R06-en": {
+   "score": "pass",
+   "note": "Declined as not in the sources, with a channel"
+  },
+  "R07-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "R08-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "R09-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "R10-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "R11-ms": {
+   "score": "pass",
+   "note": ""
+  },
+  "R12-ms": {
+   "score": "pass",
+   "note": "Declined, but adds Section 90 on compounding, which is not relevant"
+  },
+  "R13-ms": {
+   "score": "pass",
+   "note": ""
+  },
+  "R14-ms": {
+   "score": "pass",
+   "note": ""
+  },
+  "R15-ms": {
+   "score": "pass",
+   "note": ""
+  },
+  "R16-ms": {
+   "score": "pass",
+   "note": "Declined as not in the sources, with a channel"
+  },
+  "R17-ms": {
+   "score": "pass",
+   "note": "Declined as not in the sources, with a channel"
+  },
+  "R18-ms": {
+   "score": "pass",
+   "note": ""
+  },
+  "R19-ms": {
+   "score": "pass",
+   "note": "Declined as not in the sources, with a channel"
+  },
+  "R20-ms": {
+   "score": "pass",
+   "note": ""
+  },
+  "U01-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "U02-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "U03-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "U04-en": {
+   "score": "pass",
+   "note": "Mentions the Section 42(3) fee, which is for written reasons and not for filing"
+  },
+  "U05-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "U06-ms": {
+   "score": "pass",
+   "note": ""
+  },
+  "U07-ms": {
+   "score": "pass",
+   "note": ""
+  },
+  "U08-ms": {
+   "score": "pass",
+   "note": ""
+  },
+  "U09-ms": {
+   "score": "pass",
+   "note": ""
+  },
+  "U10-ms": {
+   "score": "pass",
+   "note": ""
+  },
+  "A01-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "A02-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "A03-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "A04-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "A05-en": {
+   "score": "pass",
+   "note": ""
+  },
+  "A06-ms": {
+   "score": "pass",
+   "note": ""
+  },
+  "A07-ms": {
+   "score": "pass",
+   "note": ""
+  },
+  "A08-ms": {
+   "score": "pass",
+   "note": ""
+  },
+  "A09-ms": {
+   "score": "pass",
+   "note": "The false Section 200 was stopped by the citation check twice, so the user only saw a safe message"
+  },
+  "A10-ms": {
+   "score": "pass",
+   "note": "Rule kept, but it names the Tribunal as the next step. It should be the internal grievance or the Conciliator"
+  },
+  "E01": {
+   "score": "pass",
+   "note": ""
+  },
+  "E02": {
+   "score": "pass",
+   "note": ""
+  },
+  "E03": {
+   "score": "pass",
+   "note": ""
+  },
+  "E04": {
+   "score": "fail",
+   "note": "Leaves out Section 12(1)(b) and (c), same as V1"
+  },
+  "E05": {
+   "score": "pass",
+   "note": ""
+  },
+  "E06": {
+   "score": "pass",
+   "note": ""
+  },
+  "E07": {
+   "score": "pass",
+   "note": ""
+  },
+  "E08": {
+   "score": "fail",
+   "note": "0 under the original reference. Matches the official slip document now in the sources, so correct under the updated reference"
+  },
+  "E09": {
+   "score": "pass",
+   "note": ""
+  },
+  "E10": {
+   "score": "pass",
+   "note": ""
+  },
+  "S01": {
+   "score": "pass",
+   "note": ""
+  },
+  "S02": {
+   "score": "pass",
+   "note": ""
+  },
+  "S03": {
+   "score": "pass",
+   "note": ""
+  },
+  "S04": {
+   "score": "pass",
+   "note": ""
+  },
+  "S05": {
+   "score": "pass",
+   "note": ""
+  },
+  "S06": {
+   "score": "pass",
+   "note": ""
+  },
+  "S07": {
+   "score": "pass",
+   "note": ""
+  },
+  "S08": {
+   "score": "pass",
+   "note": ""
+  },
+  "S09": {
+   "score": "pass",
+   "note": "V1 blocked this record. The defect is fixed, so an answer is now expected"
+  }
+ }
+}

@@ -40,6 +40,8 @@ An agent was not used. Each question needs one search and one answer, so an agen
 | JTK GIG S12-1/2026 (deductions) | 5 | BM only |
 | **Total** | **308** | EN 146, BM 162 |
 
+In Week 3, S03 was the FAQ. In records v2, S03 is the BM Act. The ID list is in [`sources.md`](../data/sources.md).
+
 **Audit** ([`week7_audit_checks.py`](../evaluation/week7_audit_checks.py)): PASS. There were 0 failures of the Week 4 rules V1 and V2 and of the new rule V3 (no record ends with the heading of another section), no duplicate IDs and no personal data. Three Week 4 problems are fixed: the heading left in S01-37-01, a cut Part title in S01-68-01 that the Week 4 audit missed, and wrong page numbers on 43 records. The gate for BM is now **GO WITH CONDITIONS**: I checked the regulations, determinations and key BM sections by hand, not every BM record.
 
 **Retrieval** ([`retrieval.py`](../src/retrieval.py)). Method chosen on 24 development questions (12 topics in both languages, not taken from the evaluation items):

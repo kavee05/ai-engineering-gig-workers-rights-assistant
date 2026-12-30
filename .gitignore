@@ -17,5 +17,7 @@ data/pipeline_v1/*/prepared_text.jsonl
 # Exported PDFs for e-learning submission (kept local)
 /*.pdf
 /*.docx
+# Week 8 questions and reference answers stay private
+evaluation/week8_test_cases.json
 # Week 5 questions and answers stay private
 evaluation/week5_private_eval.json

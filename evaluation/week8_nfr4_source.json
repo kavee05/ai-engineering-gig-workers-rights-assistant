@@ -1,0 +1,56 @@
+{
+ "note": "NFR4 test only. Not part of V2. English pages only, not audited.",
+ "files": {
+  "pua144_2026.pdf": {
+   "url": "https://www.mohr.gov.my/aktapekerjagig2025/assets/documents/PUA144_2026%20-%20PERATURAN%20PEKERJA%20GIG%20(TRIBUNAL%20PEKERJA%20GIG).pdf",
+   "sha256": "ce18502e111191ee7f171a251ecd3419d867702ba69538b17ee9498d06c794e6"
+  }
+ },
+ "sources": [
+  {
+   "source_id": "S09",
+   "file": "pua144_2026.pdf",
+   "language": "en",
+   "label": "P.U.(A) 144/2026 Gig Workers (Gig Workers Tribunal) Regulations 2026",
+   "cite": "P.U.(A) 144/2026",
+   "unit": "Regulation",
+   "start": "IN exercise of",
+   "units": 10,
+   "pages": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "headers": [
+    "^P\\s?\\.U\\.\\s?\\(A\\) 144$",
+    "^\\d{1,2}$",
+    "^_+$"
+   ],
+   "schedule": "FIRST SCHEDULE",
+   "end": "^Made \\d",
+   "group": "pua144",
+   "titles": {
+    "1": "Citation and commencement",
+    "2": "Reference to Tribunal",
+    "3": "Representation before Tribunal",
+    "4": "Hearing",
+    "5": "Notes of evidence",
+    "6": "Adjournment",
+    "7": "Withdrawal of dispute by parties",
+    "8": "Award for agreed settlement",
+    "9": "Fee for reasons for award and dismissal of complaint",
+    "10": "Record of proceedings"
+   },
+   "repairs": {
+    "heari ng": "hearing",
+    "purpose s of": "purposes of",
+    "part y": "party",
+    "me thod": "method",
+    "proceeding s before": "proceedings before",
+    "R egistrar": "Registrar"
+   }
+  }
+ ]
+}
